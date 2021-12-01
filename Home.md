@@ -1,0 +1,112 @@
+# Welcome to the EPP 575 RNA Sequencing Workshop wiki!
+The purpose of this wiki page is to provide a resource for students and instructors for the Introduction to Linux and RNASeq Workshop.
+
+Catalog Information: EPP 575
+
+Dates: January 13-14 and 18-21, 9 am to 11:30 am
+
+Location: Ag Campus, PBB 113
+
+For registered students, please review the syllabus, which contains important information on **attendance and grading.**
+
+## Videos
+We will host recordings of all classes for anyone who is unable to attend class.
+
+## Introduction
+This one-credit course meets over a period of two weeks. The overall goal of the section is to provide an introduction to computational analysis of RNA sequencing data. The first two classes, taught on January 13 and 14, 2022, covers the basics of command line programming on UTIA’s Computational Resources server. The remainder of the course, taught from January 18 to 21, 2022, utilizes these basics in analyzing RNA sequencing data. Basic steps such as quality assessment, read mapping, and differential expression analysis will be covered.
+
+## Software
+We will use the following software in this class to process mRNA reads. While we picked what we consider to be respected community standards, each step of the pipeline has many viable alternatives, as we will discuss during the class.
+
+* [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - Examine read quality metrics
+* [Skewer](https://github.com/relipmoc/skewer) - Trim adapters and low quality bases from reads
+* [STAR](https://github.com/alexdobin/STAR) - Map reads to reference genome
+* [samtools](http://www.htslib.org/) - Manipulate sam/bam files, light weight alignment viewer
+* [IGV](https://www.broadinstitute.org/igv/) - Sophisticated alignment viewer
+* [HTseq-count](http://www-huber.embl.de/users/anders/HTSeq/doc/count.html) - Quantify reads per feature (ie gene)
+* [DESeq2](http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html) - Statistical testing of differential gene expression
+* [BLAST](http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml) - Search reads against a sequence database for sequence similarity 
+
+## Prerequisites
+It is strongly recommended that everyone have:
+
+* Basic Linux experience.
+* Basic R experience.
+* An understanding of RNA from a biological standpoint and RNA sequencing from a laboratory perspective.
+
+**Students are responsible for bringing their laptops to class each day.**
+
+## Instructors
+This course has been designed and will be taught by a group of students, staff and faculty at UT:
+* [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
+* Matthew Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
+* Lav Yadav, Postdoctoral Scholar, Entomology and Plant Pathology
+* Tara Rickman, Research Associate, Entomology and Plant Pathology
+* Ryan Kuster, PhD student in Entomology and Plant Pathology
+* Trinity Hamm, PhD student in Entomology and Plant Pathology
+
+## Code of Conduct
+This workshop is a community event intended for networking and collaboration as well as learning. We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the workshop. To make clear what is expected, everyone taking part —instructors, helpers, organizers, and learners—is required to conform to the [[Code of Conduct]]. Any concerns should be emailed directly to Meg Staton.
+
+## Course data
+This course will utilize publicly available data associated with _Arabidopsis thaliana_, a well-understood model organism.
+
+## Schedule
+
+### Day 1: Thursday, Jan. 13
+
+Goals for Day 1:
+
+* Introduce available remote servers on UTK.
+* Understand how to login and navigate remote servers.
+
+9:00am - Introduction and Syllabus Overview
+9:30am - Overview of UTIACR (and ISAAC?)
+10 minute break between these sections
+10:30am - Linux Introduction - Logging into the servers, basic navigation
+
+### Day 2: Friday, Jan. 14
+
+9:00am - Linux Introduction Continued - Viewing, editing, and creating files
+9:30am - Directory Set-Up
+10 minute break
+10:00am - Transferring files
+10:30am - Lab: BLAST
+
+### Day 3: Tuesday, Jan. 18
+
+9:00am - Slides: Introduction to RNA Sequencing (MATT)
+Discuss FASTQ/FASTA formats, paired-end vs single-end
+9:30am - Lab: Quality Assessment (FastQC/MultiQC)
+10 minute break
+10:00am - Slides: Trimming (RYAN)
+10:15am - Lab: Trimming reads (Skewer/NGSComposer, based on Ryan’s preference), Post-Trimming Quality Assessment
+
+### Day 4: Wednesday, Jan. 19
+
+9:00am - Slides: Read Mapping (LAV)
+Discuss GFF3 format
+9:30am - Lab: Read mapping (STAR)
+As reads map, Slides discussing SAM/BAM/CRAM formats
+10 minute break
+10:30 - Slides: Visualizing Mapped Reads (MATT)
+11:00 - Lab: Visualization (IGV) 
+
+### Day 5: Thursday, Jan. 20
+
+9:00am - Slides: Counting Reads
+9:30am - Lab: Counting Reads (HTSeq-count)
+10 minute break
+10:15am - Slides: Scaling Up with Nextflow Workflows (Optional) (MATT)
+
+### Day 6: Friday, Jan. 21
+
+9:00am - Slides: DESeq2 Differential Expression analysis (MATT and LAV)
+9:30am - Lab: Identify Differentially Expressed Genes (DESeq2)
+10 minute break
+10:45am - Slides: GO Enrichment (TARA?)
+11:15am - Closing thoughts
+
+## Previous course materials
+
+[2019 RNASeq Workshop Homepage](https://github.com/statonlab/rnaseq_workshop/wiki)
