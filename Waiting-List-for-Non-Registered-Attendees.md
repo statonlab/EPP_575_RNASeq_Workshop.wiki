@@ -3,3 +3,4 @@ This list contains staff, faculty, and other students who are interested in taki
 * Surya Shrestha (sshres18@utk.edu), Postdoctoral scholar
 * Ramona Russell (rpersad@utk.edu), Postdoctoral scholar
 * Vivek Shrestha (vshresth@utk.edu), Postdoctoral scholar
+* Lauren Hudson (lkhudson@utk.edu), Postdoctoral scholar
