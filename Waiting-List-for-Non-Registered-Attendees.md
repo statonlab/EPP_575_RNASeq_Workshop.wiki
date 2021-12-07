@@ -5,3 +5,4 @@ This list contains staff, faculty, and other students who are interested in taki
 * Vivek Shrestha (vshresth@utk.edu), Postdoctoral scholar
 * Lauren Hudson (lkhudson@utk.edu), Postdoctoral scholar
 * Barun Majumder (barun@utk.edu), Postdoctoral scholar
+* Rajeev Roy (rroy7@vols.utk.edu), Graduate student
