@@ -7,3 +7,6 @@ This list contains staff, faculty, and other students who are interested in taki
 * Barun Majumder (barun@utk.edu), Postdoctoral scholar
 * Rajeev Roy (rroy7@vols.utk.edu), Graduate student
 * Iyanu Oduwole (ioduwole@vols.utk.edu), Graduate teaching assistant
+* Yongil Yang (yyang98@utk.edu), Research scientist
+* Timothy Chaffin (tchaffi2@utk.edu), Research technician
+* Claire Schamp (cschamp@vols.utk.edu), Graduate research assistant
