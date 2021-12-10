@@ -59,7 +59,7 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 9:30am - Log in and start [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)(Meg)
 
-9:40am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)(Lav)
+9:40am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)(Meg)
 
 10:15am - 10 minute break
 
@@ -67,7 +67,7 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 ### Day 2: Friday, Jan. 14
 
-9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)(Meg)
+9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)(Lav)
 
 9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and do practice quiz (Trinity)
 
@@ -77,9 +77,9 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 10:20am - Transferring files (Meg)
 
-10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Lav)
+10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Trinity)
 
-11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)(Meg)
+11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)(Lav)
 
 
 ### Day 3: Tuesday, Jan. 18
