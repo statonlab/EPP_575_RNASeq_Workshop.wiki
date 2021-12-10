@@ -61,10 +61,15 @@ Goals for Day 1:
 * Understand how to log in and navigate remote servers.
 
 9:00am - [Introductory Slides](https://docs.google.com/presentation/d/1mCuFq-3ehMl1Qnraxt3Yb9o0xiF7bldK/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [Syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf) Overview
+
 9:30am - [Log in]
+
 9:45am - [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)
+
 9:55am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)
+
 10:15am - 10 minute break
+
 10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)
 
 ### Day 2: Friday, Jan. 14
