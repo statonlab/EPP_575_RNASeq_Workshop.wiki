@@ -68,12 +68,17 @@ This course will utilize publicly available data associated with _Arabidopsis th
 ### Day 2: Friday, Jan. 14
 
 9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)(Meg)
+
 9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and do practice quiz (Trinity)
+
 9:45am - Lab: BLAST (Meg)
 
 10:00am - 10 minute break
-10:15am - Transferring files (Meg)
+
+10:20am - Transferring files (Meg)
+
 10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Lav)
+
 11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)(Meg)
 
 
