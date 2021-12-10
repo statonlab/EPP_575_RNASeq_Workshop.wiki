@@ -75,11 +75,9 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 10:00am - 10 minute break
 
-10:20am - Transferring files (Meg)
+10:30am - Transferring files (Meg)
 
-10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Trinity)
-
-11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)(Lav)
+10:45am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Lav)
 
 
 ### Day 3: Tuesday, Jan. 18
