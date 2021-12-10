@@ -55,32 +55,26 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 ### Day 1: Thursday, Jan. 13
 
-Goals for Day 1:
+9:00am - [Introductory Slides](https://docs.google.com/presentation/d/1mCuFq-3ehMl1Qnraxt3Yb9o0xiF7bldK/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [Syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf) Overview (Meg)
 
-* Introduce available remote servers on UTK.
-* Understand how to log in and navigate remote servers.
+9:30am - Log in and start [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)(Meg)
 
-9:00am - [Introductory Slides](https://docs.google.com/presentation/d/1mCuFq-3ehMl1Qnraxt3Yb9o0xiF7bldK/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [Syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf) Overview
-
-9:30am - [Log in]
-
-9:45am - [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)
-
-9:55am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)
+9:40am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)(Lav)
 
 10:15am - 10 minute break
 
-10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)
+10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)(Trinity)
 
 ### Day 2: Friday, Jan. 14
 
-9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)
-9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and do practice quiz
-9:45am - Lab: BLAST
+9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)(Meg)
+9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and do practice quiz (Trinity)
+9:45am - Lab: BLAST (Meg)
+
 10:00am - 10 minute break
-10:15am - Transferring files
-10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
-11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)
+10:15am - Transferring files (Meg)
+10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Lav)
+11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)(Meg)
 
 
 ### Day 3: Tuesday, Jan. 18
