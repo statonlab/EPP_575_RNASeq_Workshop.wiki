@@ -7,13 +7,13 @@ Dates: January 13-14 and 18-21, 9 am to 11:30 am
 
 Location: Ag Campus, PBB 113
 
-For registered students, please review the syllabus, which contains important information on **attendance and grading.**
+For registered students, please review [the syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf), which contains important information on **attendance and grading.**
 
 ## Videos
 We will host recordings of all classes for anyone who is unable to attend class.
 
 ## Introduction
-This one-credit course meets over a period of two weeks. The overall goal of the section is to provide an introduction to computational analysis of RNA sequencing data. The first two classes, taught on January 13 and 14, 2022, covers the basics of command line programming on UTIA’s Computational Resources server. The remainder of the course, taught from January 18 to 21, 2022, utilizes these basics in analyzing RNA sequencing data. Basic steps such as quality assessment, read mapping, and differential expression analysis will be covered.
+This one-credit course meets over a period of two weeks. The overall goal of the section is to provide an introduction to computational analysis of RNA sequencing data. The first two classes, taught on January 13 and 14, 2022, cover the basics of command line programming on UTIA’s Computational Resources server. The remainder of the course, taught from January 18 to 21, 2022, utilizes these basics in analyzing RNA sequencing data. Basic steps such as quality assessment, read mapping, and differential expression analysis will be covered.
 
 ## Software
 We will use the following software in this class to process mRNA reads. While we picked what we consider to be respected community standards, each step of the pipeline has many viable alternatives, as we will discuss during the class.
@@ -37,7 +37,7 @@ It is strongly recommended that everyone have:
 **Students are responsible for bringing their laptops to class each day.**
 
 ## Instructors
-This course has been designed and will be taught by a group of students, staff and faculty at UT:
+This course has been designed and will be taught by a group of students, staff, and faculty at UT:
 * [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
 * Matthew Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
 * Lav Yadav, Postdoctoral Scholar, Entomology and Plant Pathology
@@ -58,20 +58,25 @@ This course will utilize publicly available data associated with _Arabidopsis th
 Goals for Day 1:
 
 * Introduce available remote servers on UTK.
-* Understand how to login and navigate remote servers.
+* Understand how to log in and navigate remote servers.
 
-9:00am - Introduction and Syllabus Overview
-9:30am - Overview of UTIACR (and ISAAC?)
-10 minute break between these sections
-10:30am - Linux Introduction - Logging into the servers, basic navigation
+9:00am - [Introductory Slides](https://docs.google.com/presentation/d/1mCuFq-3ehMl1Qnraxt3Yb9o0xiF7bldK/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [Syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf) Overview
+9:30am - [Log in]
+9:45am - [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)
+9:55am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)
+10:15am - 10 minute break
+10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)
 
 ### Day 2: Friday, Jan. 14
 
-9:00am - Linux Introduction Continued - Viewing, editing, and creating files
-9:30am - Directory Set-Up
-10 minute break
-10:00am - Transferring files
-10:30am - Lab: BLAST
+9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)
+9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and do practice quiz
+9:45am - Lab: BLAST
+10:00am - 10 minute break
+10:15am - Transferring files
+10:30am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)
+11:00am - [Software Carpentry Lesson 5 - Loops](https://swcarpentry.github.io/shell-novice/05-loop/index.html)
+
 
 ### Day 3: Tuesday, Jan. 18
 
