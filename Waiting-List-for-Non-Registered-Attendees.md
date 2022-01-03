@@ -10,5 +10,5 @@ This list contains staff, faculty, and other students who are interested in taki
 * Yongil Yang (yyang98@utk.edu), Research scientist
 * Timothy Chaffin (tchaffi2@utk.edu), Research technician
 * Claire Schamp (cschamp@vols.utk.edu), Graduate research assistant
-* Lu Cao (lcao5@vols.utk.edu), Postdoctoral research associate
+* Liu Cao (lcao5@vols.utk.edu), Postdoctoral research associate
 * Jin Han (jhan9@utk.edu), Research specialist
