@@ -5,7 +5,7 @@ Catalog Information: EPP 575
 
 Dates: January 13-14 and 18-21, 9 am to 11:30 am
 
-Location: Ag Campus, PBB 113
+Location: Ag Campus, PBB 160
 
 For registered students, please review [the syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf), which contains important information on **attendance and grading.**
 
