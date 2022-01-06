@@ -16,7 +16,7 @@ https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-7933/samples/
 
 Samples were subsetted to include only the first one million sequences in each file. These samples are for today's lab only, if you're interested in applying trimming to the actual course data, the relevant methodology will be provided at the end of this page in the *Appendix* section.
 
-## Steps:
+# Steps:
 
 
 
