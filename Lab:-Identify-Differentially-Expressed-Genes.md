@@ -117,7 +117,7 @@ summary(MaxRes)
 Next, let's look at the MA plot.
 
 ```
-plotMA(MaxRes, ylim=c(-6,6)
+plotMA(MaxRes, ylim=c(-6,6))
 ```
 
 During the Results step, we set the alpha parameter to 0.05. We can isolate the genes of significance by subsetting the list for only those genes with an adjusted p-value of 0.05 or less. Why use the adjusted p-value over the regular p-value?
