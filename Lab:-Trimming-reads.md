@@ -20,7 +20,7 @@ Samples were subsetted to include only the first one million sequences in each f
 
 
 
-### 1. Consider the metadata for your sequences and their library prep
+## 1. Consider the metadata for your sequences and their library prep
 
 Original publication for today's example dataset:  
 https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.14776
@@ -36,14 +36,14 @@ AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
 
 
 
-### 2. Prepare your project directory
+## 2. Prepare your project directory
 
 Go to your personal project directory.
 
-Change to the fastqc directory in your analysis directory, then create a trimming_example subdirectory:
+Change to the raw_data directory in your analysis directory, then create a trimming_example subdirectory:
 
 ```
-cd 1_fastqcRaw
+cd raw_data
 mkdir trimming_example
 cd trimming_example
 ```
@@ -51,13 +51,13 @@ cd trimming_example
 Create symbolic links to the example datasets:
 
 ```
-ln -s /pickett_centaur/project/EPP575_testrun/raw_data/trimming_example/example_*
-cp /pickett_centaur/project/EPP575_testrun/raw_data/trimming_example/truseq_adapters.txt ./
+ln -s /pickett_centaur/project/EPP575_testrun/raw_data/trimming_example/example_* ./
+cp /pickett_centaur/project/EPP575_testrun/raw_data/trimming_example/truseq_adapters.fa ./
 ```
 
 
 
-### 3. Explore the files manually for adapters and quality
+## 3. Explore the files manually for adapters and quality
 
 First, let's manually look to see if Illumina adapter sequences are present. Output the first 10,000 sequences of the example file using the *head* command and pipe this into the lightweight file viewer *less*
 
@@ -83,7 +83,15 @@ Press 'q' to escape the text viewer. Let's allow actual bioinformatic tools to p
 
 
 
-### 4. Check QC before trimming
+## 4. Check QC before trimming
+
+Go to your analysis directory from the last lab, change to the 1_fastqcRaw subdirectory, then make a subdirectory for this example:
+
+```
+cd 1_fastqcRaw
+mkdir trimming_example
+cd trimming_example
+```
 
 If it isn't already loaded from the previous lab section, make fastqc available:
  
@@ -95,26 +103,22 @@ Run the following:
 
 ```
 mkdir example_summary
-fastqc -o example_summary example_1.fastq >& example_1.fastQC.out
-fastqc -o example_summary example_2.fastq >& example_2.fastQC.out
+fastqc -o example_summary ../../../raw_data/trimming_example/example_1.fastq >& example_1.fastQC.out
+fastqc -o example_summary ../../../raw_data/trimming_example/example_2.fastq >& example_2.fastQC.out
 ```
 
-Alternatively, to run a for-loop on both files in the directory, we could use something like:
-
-```
-for i in example_*.fastqc; do fastqc -o fastqQC_summary $i >& $i.fastQC.out ; done
-```
+Note the use of "../" to give the relative path to our input data.
 
 
 
-### 5. Run Skewer
+## 5. Run Skewer
 
 Now that we've seen the quality metrics for our data, we'll clean it up using Skewer. Change back to your analysis directory and make a new directory for trimming along with a subdirectory for this example.
 
 ```
-mkdir 2_trimming
-mkdir 2_trimming/trimming_example
-cd 2_trimming/trimming_example
+mkdir 2a_trimming
+mkdir 2a_trimming/trimming_example
+cd 2a_trimming/trimming_example
 ```
 
 Skewer is saved locally, so we won't need spack this time.
@@ -123,25 +127,41 @@ To run Skewer on the example files:
 
 ```
 /pickett_centaur/software/skewer/skewer \
-  -x /pickett_centaur/software/Trimmomatic-0.39/adapters/all.fa \
+  -x ../../../raw_data/trimming_example/truseq_adapters.fa \
   -l 30 \
-  ../../example_1.fastq \
-  example_2.fastq \
+  ../../../raw_data/trimming_example/example_1.fastq \
+  ../../../raw_data/trimming_example/example_2.fastq \
   -o example \
   >& example.trim_output
 ```
 
 
-### 6. Check QC after trimming
+## 6. Check QC after trimming
 
-
-
-### 7. Prepare raw dataset for tomorrow's lab:
-
-For the sake of illustration and computation, we'll use pre-trimmed files for all downstream steps. Create symbolic links in your trimming folder by running the following command:
+Change back to the analysis directory and create the following directories:
 
 ```
-ls -s <path to already trimmed files>
+mkdir 2b_fastqcTrimmed
+mkdir 2b_fastqcTrimmed/trimming_example
+cd 2b_fastqcTrimmed/trimming_example
+```
+
+Now run fastqc again
+
+```
+mkdir example_summary_trimmed
+fastqc -o example_summary_trimmed ../../2a_trimming/trimming_example/example-trimmed-pair1.fastq >& example_trimmed_1.fastQC.out
+fastqc -o example_summary_trimmed ../../2a_trimming/trimming_example/example-trimmed-pair2.fastq >& example_trimmed_2.fastQC.out
+```
+
+
+## 7. Prepare raw dataset for tomorrow's lab:
+
+For the sake of illustration and computation, we used a small dataset for this lab. Continuing with the Arabidopsis data, we'll use pre-trimmed files for all downstream steps. Create symbolic links in your 2a_trimming folder by running the following command:
+
+```
+cd 2a_trimming
+ln -s /pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/*.fastq ./
 ```
 
 If you'd like to follow the exact steps used in preparing these files, see the *Appendix* below.
