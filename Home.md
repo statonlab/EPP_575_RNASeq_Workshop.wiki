@@ -84,34 +84,49 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 9:00am - Slides: Introduction to RNA Sequencing (MATT)
 Discuss FASTQ/FASTA formats, paired-end vs single-end
+
 9:30am - Lab: Quality Assessment (FastQC/MultiQC)
+
 10 minute break
+
 10:00am - Slides: Trimming (RYAN)
+
 10:15am - Lab: Trimming reads (Skewer/NGSComposer, based on Ryan’s preference), Post-Trimming Quality Assessment
 
 ### Day 4: Wednesday, Jan. 19
 
 9:00am - Slides: Read Mapping (LAV)
 Discuss GFF3 format
+
 9:30am - Lab: Read mapping (STAR)
 As reads map, Slides discussing SAM/BAM/CRAM formats
+
 10 minute break
+
 10:30 - Slides: Visualizing Mapped Reads (MATT)
+
 11:00 - Lab: Visualization (IGV) 
 
 ### Day 5: Thursday, Jan. 20
 
 9:00am - Slides: Counting Reads
+
 9:30am - Lab: Counting Reads (HTSeq-count)
+
 10 minute break
+
 10:15am - Slides: Scaling Up with Nextflow Workflows (Optional) (MATT)
 
 ### Day 6: Friday, Jan. 21
 
 9:00am - Slides: DESeq2 Differential Expression analysis (MATT and LAV)
+
 9:30am - Lab: Identify Differentially Expressed Genes (DESeq2)
+
 10 minute break
+
 10:45am - Slides: GO Enrichment (TARA?)
+
 11:15am - Closing thoughts
 
 ## Previous course materials
