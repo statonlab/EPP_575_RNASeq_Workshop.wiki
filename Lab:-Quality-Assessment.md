@@ -1,0 +1,79 @@
+## Software
+
+[FastQC Website](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+
+[MultiQC Website](https://multiqc.info/)
+
+## Quality assessment of read files
+
+All raw data will be located in `/pickett_centaur/project/EPP575_testrun/raw_data/`.
+
+To confirm, run:
+
+```
+ls /pickett_centaur/project/EPP575_testrun/raw_data/
+```
+
+You should see 8 files. Does that mean we have 8 samples?
+
+### Symbolic links
+
+These files are big, and copying each file will use up too much memory for our system. Rather than copying files to your directory, I recommend creating a symbolic link.
+
+Navigate to your personal working directory, and create a directory to store your raw data. Within this directory, run this command:
+
+```
+ln -s /pickett_centaur/project/EPP575_testrun/raw_data/SRR17062759_1.fastq
+```
+
+This creates a symbolic link to the file; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. 
+
+Within your analysis directory, create the first directory:
+
+```
+mkdir 1_fastqcRaw
+cd 1_fastqcRaw
+```
+
+FastQC is not available by default on Centaur; load it with the following command:
+
+``` 
+spack load fastqc@0.11.9%gcc@8.3.1
+```
+
+Test that fastqc loaded properly for you. What message pops up if you just run `fastqc`? How about `fastqc -h`?
+
+To run fastqc on your data, run the following:
+
+```
+mkdir SRR17062759_1.fastQC
+fastqc -o SRR17062759_1.fastQC SRR17062759_1.fastq >& SRR17062759_1.fastQC.out
+```
+
+This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing.
+
+## Challenge
+
+We have performed quality assessment on one read pair file for sample SRR17062759. **Repeat this for the second read pair file.**
+
+## MultiQC
+
+Once you have both FastQC html files, we can run MultiQC to aggregate our results. Unlike FastQC, it is available to use by default upon logging in.
+
+In the same directory you ran FastQC, run the following command:
+
+```
+multiqc .
+```
+
+What is the importance of the `.` in this command?
+
+Once it has finished running, you will have a file in your `1_fastqcRaw` directory named `multiqc_report.html`. This is the default file name of every run of MultiQC; to avoid overwriting older MultiQC reports, I recommend renaming the file:
+
+```
+mv multiqc_report.html EPP575_raw_multiqc_report.html
+``` 
+
+## Assignment
+
+Send the file labeled `EPP575_raw_multiqc_report.html` to mstaton1@utk.edu and mhuff10@utk.edu. This file must contain quality assessment information of both read pairs for sample `SRR17062759`.
