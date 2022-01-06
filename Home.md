@@ -69,7 +69,7 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)(Lav)
 
-9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and do practice quiz (Trinity)
+9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) (Trinity) and practice quiz (Meg)
 
 9:45am - Lab: BLAST (Meg)
 
