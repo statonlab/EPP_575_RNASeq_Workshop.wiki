@@ -59,3 +59,8 @@ And lets decompress it:
 ```
 unzip shell-lesson-data.zip
 ```
+
+And finally, lets move from our current location (home directory) into the lesson directory
+```
+cd shell-lesson-data
+```
