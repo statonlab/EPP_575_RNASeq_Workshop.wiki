@@ -168,7 +168,7 @@ Goals:
 |9:00am - Slides: DESeq2 Differential Expression analysis|Matt and Lav|
 |9:30am - [[Lab: Identify Differentially Expressed Genes]] (DESeq2)||
 |10 minute break||
-|10:45am - Slides: GO Enrichment|Tara?|
+|10:45am - Slides: GO Enrichment|Tara|
 |11:15am - Closing thoughts||
 
 Homework:
