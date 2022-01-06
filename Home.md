@@ -102,7 +102,7 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - Slides: Introduction to RNA Sequencing|Matt|
+|9:00am - [Slides: Introduction to RNA Sequencing](https://docs.google.com/presentation/d/1c4WDoSgBcs-GThq7JiBLxQ9DwKzDtVeM_XwrrAt4nNY/edit?usp=sharing)|Matt|
 |Discuss FASTQ/FASTA formats, paired-end vs single-end|Matt|
 |9:30am - [[Lab: Quality Assessment]] (FastQC/MultiQC)|Matt|
 |10 minute break||
@@ -165,7 +165,7 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - Slides: DESeq2 Differential Expression analysis|Matt and Lav|
+|9:00am - [Slides: DESeq2 Differential Expression analysis](https://docs.google.com/presentation/d/1FfzvZ8hrnQNC4LtZHfcvhBXS6bBKqkMPcsktJ-xLXzE/edit?usp=sharing)|Matt and Lav|
 |9:30am - [[Lab: Identify Differentially Expressed Genes]] (DESeq2)||
 |10 minute break||
 |10:45am - Slides: GO Enrichment|Tara|
