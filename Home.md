@@ -55,79 +55,126 @@ This course will utilize publicly available data associated with _Arabidopsis th
 
 ### Day 1: Thursday, Jan. 13
 
-9:00am - [Introductory Slides](https://docs.google.com/presentation/d/1mCuFq-3ehMl1Qnraxt3Yb9o0xiF7bldK/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [Syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf) Overview (Meg)
+Goals:
+* Understand grading and learning environment for the course
+* Have a working account on Centaur and access to the class project directory
+* Develop (or review) basic usage of the Linux command line
 
-9:30am - Log in and start [[Get Set Up]], [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)(Meg)
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00am - [Introductory Slides](https://docs.google.com/presentation/d/1mCuFq-3ehMl1Qnraxt3Yb9o0xiF7bldK/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [Syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf) Overview|Meg|
+|9:30am - Log in and start [[Get Set Up]], [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)|Meg|
+|9:40am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)|Meg|
+|10:15am - 10 minute break||
+|10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)|Trinity|
 
-9:40am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)(Meg)
+Homework:
+* TBD
 
-10:15am - 10 minute break
-
-10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)(Trinity)
+---
 
 ### Day 2: Friday, Jan. 14
 
-9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)(Lav)
+Goals:
+* Understand the power and utility of high performance computational systems by seeing a BLAST example
+* Become comfortable moving around in a Linux filesystem
 
-9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) (Trinity) and practice quiz (Meg)
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00am - [Directory Organization and Lab Notebooks]||(https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)|Lav|
+|9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and practice quiz|Trinity and Meg|
+|9:45am - Lab: BLAST|Meg|
+|10:00am - 10 minute break||
+|10:30am - Transferring files|Meg|
+|10:45am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Lav|
 
-9:45am - Lab: BLAST (Meg)
+Homework:
+* TBD
 
-10:00am - 10 minute break
-
-10:30am - Transferring files (Meg)
-
-10:45am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)(Lav)
-
+---
 
 ### Day 3: Tuesday, Jan. 18
 
-9:00am - Slides: Introduction to RNA Sequencing (MATT)
-Discuss FASTQ/FASTA formats, paired-end vs single-end
+Goals:
+* Understand why quality assessment of reads matters and what metrics are important
+* Understand the reasons why read trimming may be needed and when it isn't
+* Learn to perform quality assessment and trimming of reads
 
-9:30am - [[Lab: Quality Assessment]] (FastQC/MultiQC)
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00am - Slides: Introduction to RNA Sequencing|Matt|
+|Discuss FASTQ/FASTA formats, paired-end vs single-end|Matt|
+|9:30am - [[Lab: Quality Assessment]] (FastQC/MultiQC)|Matt|
+|10 minute break||
+|10:00am - Slides: Trimming|Ryan|
+|10:15am - [[Lab: Trimming reads]]|Ryan|
 
-10 minute break
+Homework:
+* TBD
 
-10:00am - Slides: Trimming (RYAN)
-
-10:15am - [[Lab: Trimming reads]] (Skewer/NGSComposer, based on Ryan’s preference), Post-Trimming Quality Assessment
+---
 
 ### Day 4: Wednesday, Jan. 19
 
-9:00am - Slides: Read Mapping (LAV)
-Discuss GFF3 format
+Goals:
+* Understand the general algorithm behind read mapping and how to use a read mapping software program on the command line
+* Apply basic principles of experimental design to evaluate a transcriptome project
+* Visualize reads mapped to a genome and use that visualization to evaluate if read mapping was successful
 
-9:30am - [[Lab: Read mapping]] (STAR)
-As reads map, Slides discussing SAM/BAM/CRAM formats
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00am - Slides: Read Mapping|Lav|
+|Discuss GFF3 format||
+|9:30am - [[Lab: Read mapping]] (STAR)||
+|As reads map, Slides discussing SAM/BAM/CRAM formats||
+|10 minute break||
+|10:30 - Slides: Visualizing Mapped Reads|Matt|
+|11:00 - [[Lab: Visualization]] (IGV)||
 
-10 minute break
+Homework:
+* TBD
 
-10:30 - Slides: Visualizing Mapped Reads (MATT)
-
-11:00 - [[Lab: Visualization]] (IGV) 
+---
 
 ### Day 5: Thursday, Jan. 20
 
-9:00am - Slides: Counting Reads
+Goals:
+* Learn the steps involved in converting mapped reads into gene expression data
+* Apply htseq to our mapped data and produce read counts necessary for gene expression analysis
+* Consider automation of the approaches learned so far in this course
 
-9:30am - [[Lab: Counting Reads]] (HTSeq-count)
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00am - Slides: Counting Reads|Ryan|
+|9:30am - [[Lab: Counting Reads]] (HTSeq-count)|Ryan|
+|10 minute break||
+|10:15am - Slides: Scaling Up with Nextflow Workflows (Optional)|Matt|
 
-10 minute break
+Homework:
+* TBD
 
-10:15am - Slides: Scaling Up with Nextflow Workflows (Optional) (MATT)
+---
 
 ### Day 6: Friday, Jan. 21
 
-9:00am - Slides: DESeq2 Differential Expression analysis (MATT and LAV)
+Goals:
+* Become comfortable with the concept of read normalization
+* Apply DESeq2 to count data to detect significant changes in gene expression
+* Visualize gene expression patterns across samples
+* Gain intuition on networks of gene interactions using gene ontology (GO)
 
-9:30am - [[Lab: Identify Differentially Expressed Genes]] (DESeq2)
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00am - Slides: DESeq2 Differential Expression analysis|Matt and Lav|
+|9:30am - [[Lab: Identify Differentially Expressed Genes]] (DESeq2)||
+|10 minute break||
+|10:45am - Slides: GO Enrichment|Tara?|
+|11:15am - Closing thoughts||
 
-10 minute break
+Homework:
+* TBD
 
-10:45am - Slides: GO Enrichment (TARA?)
-
-11:15am - Closing thoughts
+---
 
 ## Previous course materials
 
