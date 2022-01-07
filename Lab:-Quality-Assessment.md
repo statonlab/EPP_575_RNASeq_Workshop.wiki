@@ -58,7 +58,11 @@ We have performed quality assessment on one read pair file for sample SRR1706275
 
 ## MultiQC
 
-Once you have both FastQC html files, we can run MultiQC to aggregate our results. Unlike FastQC, it is available to use by default upon logging in.
+Once you have both FastQC html files, we can run MultiQC to aggregate our results. Load it with the following command:
+
+```
+spack load py-multiqc@1.7%gcc@8.3.1
+```
 
 In the same directory you ran FastQC, run the following command:
 
