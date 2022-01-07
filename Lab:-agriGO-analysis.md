@@ -1,6 +1,6 @@
 ### GO Enrichment: agriGO analysis
 
-This lab will pick up immediately after [[Lab: Identify Differentially Expressed Genes]], within the same Rstudio session and with all your variables and results from DESeq2 still loaded in your environment. The lab will end on [agirGO](http://bioinfo.cau.edu.cn/agriGO/analysis.php) which is where we will perform the GO analysis. 
+This lab will pick up immediately after [[Lab: Identify Differentially Expressed Genes]], within the same Rstudio session and with all your variables and results from DESeq2 still loaded in your environment. The lab will end on [agriGO](http://bioinfo.cau.edu.cn/agriGO/analysis.php) which is where we will perform the GO analysis. 
 
 Additionally, ensure the annotation file `Athaliana_447_Araport11.annotation_info.txt` is copied into your current working directory. This file is located INSERT DIR LOCATION HERE.
 
