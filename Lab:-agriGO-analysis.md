@@ -78,3 +78,5 @@ write.table(myRes.go, file="go_myRes.txt", sep = " ", quote = F, row.names = F, 
 3. Under `2. Select the species:`, select `Customized annotation` and paste the content of `go_myRes.txt` into the box provided.
 4. Under `3. Select reference:`, select `Customized annotated reference` and upload the reference annotation file (`go_ref_anno.txt`).
 5. Finally, click submit and explore the results.
+
+## Assignment: How many significant GO terms are reported in the agriGO analysis? Send your response to mstaton1@utk.edu and mhuff10@utk.edu.
