@@ -168,7 +168,7 @@ Goals:
 |9:00am - [Slides: DESeq2 Differential Expression analysis](https://docs.google.com/presentation/d/1FfzvZ8hrnQNC4LtZHfcvhBXS6bBKqkMPcsktJ-xLXzE/edit?usp=sharing)|Matt and Lav|
 |9:30am - [[Lab: Identify Differentially Expressed Genes]] (DESeq2)||
 |10 minute break||
-|10:45am - Slides: GO Enrichment; [[Lab: agriGO analysis]] |Tara|
+|10:45am - [Slides: GO Enrichment](https://docs.google.com/presentation/d/19YyfyeHYFZQyP9W-dZ4vUVW51iEUbWPy/edit?usp=sharing&ouid=115822247673795072493&rtpof=true&sd=true); [[Lab: agriGO analysis]] |Tara|
 |11:15am - Closing thoughts||
 
 Homework:
