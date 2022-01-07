@@ -172,7 +172,7 @@ Goals:
 |11:15am - Closing thoughts||
 
 Homework:
-* TBD
+How many significant GO terms are reported in the agriGO analysis? Send your response to mstaton1@utk.edu and mhuff10@utk.edu.
 
 ---
 
