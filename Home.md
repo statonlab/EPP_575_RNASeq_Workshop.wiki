@@ -82,11 +82,11 @@ Goals:
 |**Material**|**Instructor**|
 |:-|:-|
 |9:00am - [Directory Organization and Lab Notebooks]||(https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)|Lav (Backup:Meg)|
-|9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and practice quiz|Trinity and Meg|
-|9:45am - Lab: BLAST|Meg|
-|10:00am - 10 minute break||
-|10:30am - Transferring files|Meg|
-|10:45am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Lav (Backup: Meg)|
+|9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) |Trinity|
+|9:45am - Break||
+|10:00am - ISAAC - the High Performance Cluster for UT |Victor Hazelwood, Director of High Performance & Scientific Computing (HPSC) |
+|10:30am - Lab: [[BLAST]] and [[Transferring Files]]|Meg|
+|11:00am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Lav (Backup: Meg)|
 
 Homework:
 * TBD
