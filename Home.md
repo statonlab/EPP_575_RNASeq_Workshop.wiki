@@ -66,7 +66,7 @@ Goals:
 |9:30am - Log in and start [[Get Set Up]], [Software Carpentry Lesson 1 - Intro to the Shell](https://swcarpentry.github.io/shell-novice/01-intro/index.html)|Meg|
 |9:40am - [Software Carpentry Lesson 2 - Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir/index.html)|Meg|
 |10:15am - 10 minute break||
-|10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)|Trinity|
+|10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html)|Trinity (Backup: Meg)|
 
 Homework:
 * TBD
@@ -81,12 +81,12 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - [Directory Organization and Lab Notebooks]||(https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)|Lav|
+|9:00am - [Directory Organization and Lab Notebooks]||(https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)|Lav (Backup:Meg)|
 |9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) and practice quiz|Trinity and Meg|
 |9:45am - Lab: BLAST|Meg|
 |10:00am - 10 minute break||
 |10:30am - Transferring files|Meg|
-|10:45am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Lav|
+|10:45am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Lav (Backup: Meg)|
 
 Homework:
 * TBD
