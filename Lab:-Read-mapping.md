@@ -12,11 +12,11 @@ Aligning reads with STAR is a two-step process:
 * Aligning Reads: This step involves using genome indexes files in combination with RNA-seq sequences (FASTA or FASTQ). STAR will map reads to the genome and generate outputs with alignment file (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal (wiggle) tracks etc.
 
 ## **Running STAR**
-1. Make a folder to store index files
+### 1. Make a folder to store index files
 
 `mkdir Star_index`
 
-2. Generation of Index Files: Input files (Reference Genome) and (Annotation)
+### 2. Generation of Index Files: Input files (Reference Genome) and (Annotation)
 
 ```
 STAR \
@@ -43,7 +43,7 @@ STAR \
 --sjdbOverhang specifies the length of the genomic sequence around the annotated junction to be used in constructing the splice junctions database. Ideally, this length should be equal to the ReadLength-1, where ReadLength is the length of the reads. For instance, for Illumina 2x100b paired-end reads, the ideal value is 100-1=99. In case of reads of varying length, the ideal value is max(ReadLength)-1. In most cases, the default value of 100 will work as well as the ideal value.
 
 
-3. Mapping Reads to Reference Genome
+### 3. Mapping Reads to Reference Genome
 
 ```
 STAR \
