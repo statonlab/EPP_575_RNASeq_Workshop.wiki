@@ -16,7 +16,7 @@ Aligning reads with STAR is a two-step process:
 
 `mkdir Star_index`
 
-### 2. Generation of Index Files: Input files (Reference Genome) and (Annotation)
+### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
 
 ```
 STAR \
