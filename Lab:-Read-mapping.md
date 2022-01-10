@@ -18,22 +18,28 @@ Aligning reads with STAR is a two-step process:
 
 2. Generation of Index Files: Input files (Reference Genome) and (Annotation)
 
-`STAR \
+```
+STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
 --genomeFastaFiles /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_TAIR10.fa \
 --runThreadN 4 \--sjdbGTFfile /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
---sjdbOverhang -1`
+--sjdbOverhang -1
+```
+
 
 3. Mapping Reads to Reference Genome
 
- ` STAR \
+```
+STAR \
  --genomeDir ./Star_index \
  --readFilesIn /pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/SRR17062759-trimmed-pair1.fastq pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/SRR17062759-trimmed-pair2.fastq \
  --runThreadN 4 \
  --outFileNamePrefix ./SRR17062759 \
- --outSAMtype BAM SortedByCoordinate` 
+ --outSAMtype BAM SortedByCoordinate
+```
+
 
 ## **Output Formats**
 
@@ -45,7 +51,8 @@ The BAM alignment file is binary in nature and is not readable by humans. Conver
 
 Useful when multiple RNA-seq data needs to be run.
 
-`for R1 in /pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/*pair1.fastq
+```
+for R1 in /pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/*pair1.fastq
 do
         R2=`sed 's/pair1/pair2/' <(echo $R1)`
         BASE=$( basename $R1 | sed 's/-trimmed-pair1.fastq*//g')
@@ -60,7 +67,8 @@ do
                 --outSAMtype BAM SortedByCoordinate \
                 --limitBAMsortRAM 13905678955 \
                 --outFileNamePrefix $BASE. &
-done`
+done
+```
 
 The BAM output can be viewed graphically using [IGV (Integrative Genomics Viewer)](https://software.broadinstitute.org/software/igv/)
 
