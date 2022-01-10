@@ -23,7 +23,8 @@ STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
 --genomeFastaFiles /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_TAIR10.fa \
---runThreadN 4 \--sjdbGTFfile /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
+--runThreadN 4 \
+--sjdbGTFfile /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang -1
 ```
