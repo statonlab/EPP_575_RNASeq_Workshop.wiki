@@ -128,7 +128,7 @@ Goals:
 |9:30am - [[Lab: Read mapping]] (STAR)||
 |As reads map, Slides discussing SAM/BAM/CRAM formats||
 |10 minute break||
-|10:30 - Slides: Visualizing Mapped Reads|Matt|
+|10:30 - [Slides: Visualizing Mapped Reads](https://docs.google.com/presentation/d/1O7Kam6KYF8OevYurgDSqqEItrksIJMUN5Mfyte-45Pw/edit?usp=sharing)|Matt|
 |11:00 - [[Lab: Visualization]] (IGV)||
 
 Homework:
