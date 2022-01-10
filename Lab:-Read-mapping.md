@@ -28,6 +28,19 @@ STAR \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang -1
 ```
+--runMode: genomeGenerate mode directs STAR to run genome indices generation job.
+
+--genomeDir: /path/to/store/genome_indices
+
+--genomeFastaFiles: /path/to/FASTA_file. Multiple reference sequences (chromosomes) are allowed for each fasta file.
+
+--runThreadN: number of threads (depends on available cores on the server node.)
+
+--sjdbGTFfile: /path/to/GTF_file (path to annotation file) STAR can be run without annotations but is not recommended.
+
+--sjdbGTFtagExonParentTranscript: For GFF3 formatted annotations you need to use --sjdbGTFtagExonParentTranscript Parent. In general, for --sjdbGTFfile files STAR only processes lines which have --sjdbGTFfeatureExon (=exon by default) in the 3rd field (column). The exons are assigned to the transcripts using parent-child relationship defined by the --sjdbGTFtagExonParentTranscript (=transcript id by default) GTF/GFF attribute.
+
+--sjdbOverhang specifies the length of the genomic sequence around the annotated junction to be used in constructing the splice junctions database. Ideally, this length should be equal to the ReadLength-1, where ReadLength is the length of the reads. For instance, for Illumina 2x100b paired-end reads, the ideal value is 100-1=99. In case of reads of varying length, the ideal value is max(ReadLength)-1. In most cases, the default value of 100 will work as well as the ideal value.
 
 
 3. Mapping Reads to Reference Genome
