@@ -53,6 +53,17 @@ STAR \
  --outFileNamePrefix ./SRR17062759 \
  --outSAMtype BAM SortedByCoordinate
 ```
+--genomeDir: /path/to/genome_indices_directory
+
+--readFilesIn: /path/to/FASTQ_file (RNA-seq trimmed data). If the read files are compressed, use the --readFilesCommand UncompressionCommand option, where UncompressionCommand is the un-compression command that takes the file name as input parameter, and sends the uncompressed output to stdout. For example, for gzipped files (*.gz) use --readFilesCommand zcat OR --readFilesCommand gunzip -c. For bzip2-compressed files, use --readFilesCommand bunzip2 -c.
+
+### _*****Pair-end data will have two input sequence files and Single-end data will have one input file. (Both pari-end data file needs to be analyzed together.**_
+
+--outFileNamePrefix: prefix for all output files
+
+--outSAMtype: output filetype (SAM default)
+
+--runThreadN: number of threads / cores
 
 
 ## **Output Formats**
