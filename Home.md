@@ -9,8 +9,11 @@ Location: Ag Campus, PBB 160
 
 For registered students, please review [the syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf), which contains important information on **attendance and grading.**
 
-## Videos
-We will host recordings of all classes for anyone who is unable to attend class.
+## Modality - Zoom/Videos
+You may attend via Zoom. The instructor has emailed the link out to everyone, please email if you need it to be resent.
+
+
+We will host recordings of all classes for anyone who is unable to attend class or wishes to review the material at a later time. The recordings of the classes will be posted below.
 
 ## Introduction
 This one-credit course meets over a period of two weeks. The overall goal of the section is to provide an introduction to computational analysis of RNA sequencing data. The first two classes, taught on January 13 and 14, 2022, cover the basics of command line programming on UTIA’s Computational Resources server. The remainder of the course, taught from January 18 to 21, 2022, utilizes these basics in analyzing RNA sequencing data. Basic steps such as quality assessment, read mapping, and differential expression analysis will be covered.
