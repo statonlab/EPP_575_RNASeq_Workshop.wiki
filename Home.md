@@ -151,7 +151,7 @@ Goals:
 |9:00am - Slides: Counting Reads|Ryan|
 |9:30am - [[Lab: Counting Reads]] (HTSeq-count)|Ryan|
 |10 minute break||
-|10:15am - Slides: Scaling Up with Nextflow Workflows (Optional)|Matt|
+|10:15am - [Slides: Scaling Up with Nextflow Workflows (Optional)](https://docs.google.com/presentation/d/12WJ__Ac-ywsz-qH9tMlVfpO8X2GDBVVqSBkytL4tu1k/edit?usp=sharing)|Matt|
 
 Homework:
 * TBD
