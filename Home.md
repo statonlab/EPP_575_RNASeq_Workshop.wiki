@@ -7,7 +7,7 @@ Dates: January 13-14 and 18-21, 9 am to 11:30 am
 
 Location: Ag Campus, PBB 160
 
-For registered students, please review [the syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version1.pdf), which contains important information on **attendance and grading.**
+For registered students, please review [the syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version2.pdf), which contains important information on **attendance and grading.**
 
 ## Modality - Zoom/Videos
 You may attend via Zoom. The instructor has emailed the link out to everyone, please email if you need it to be resent.
