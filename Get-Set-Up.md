@@ -13,13 +13,6 @@ Navigate to [https://setuplinux.utk.edu/](https://setuplinux.utk.edu/), login. Y
 * Some other version of windows or Powershell not working? 
   * Try [mobaxterm](https://mobaxterm.mobatek.net/)
 
-## Get the VPN sorted out
-You will need to download Pulse Secure and log in.
-
-[Directions from OIT](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/ArticleDet?ID=122938&SIDs=9534)
-
-You'll need to have the VPN connected anytime you use ssh to the server.
-
 ## SSH
 Time to try it out! At the command line prompt:
 ```
