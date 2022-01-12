@@ -1,5 +1,9 @@
 ## Edit your OIT account
-Navigate to [https://setuplinux.utk.edu/](https://setuplinux.utk.edu/), login. Set posixAccount attribute and associated metadata. ( I can't actually remember how this works, hopefully its obvious)
+If you haven't already...
+
+Navigate to [https://setuplinux.utk.edu/](https://setuplinux.utk.edu/), login. You may have to logout and log back in to get it to work.
+
+[Activate the VPN](https://help.utk.edu/kb/index.php?func=show&e=2712)
 
 ## Get a shell on your laptop
 * If you have an Apple
