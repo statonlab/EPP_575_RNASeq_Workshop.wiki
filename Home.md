@@ -108,11 +108,11 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - [Slides: Introduction to RNA Sequencing](https://docs.google.com/presentation/d/1c4WDoSgBcs-GThq7JiBLxQ9DwKzDtVeM_XwrrAt4nNY/edit?usp=sharing)|Matt|
+|9:00am - [Slides: Introduction to RNA Sequencing](https://docs.google.com/presentation/d/1S4AODKBJ0SsOF6EaO-i9_CfdL1wP16a3qz6XFv-LIQs/edit?usp=sharing)|Matt|
 |Discuss FASTQ/FASTA formats, paired-end vs single-end|Matt|
 |9:30am - [[Lab: Quality Assessment]] (FastQC/MultiQC)|Matt|
 |10 minute break||
-|10:00am - Slides: Trimming|Ryan|
+|10:00am - [Slides: Trimming](https://docs.google.com/presentation/d/1c4WDoSgBcs-GThq7JiBLxQ9DwKzDtVeM_XwrrAt4nNY/edit?usp=sharing)|Ryan|
 |10:15am - [[Lab: Trimming reads]]|Ryan|
 
 Homework:
