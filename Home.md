@@ -75,6 +75,8 @@ Homework:
 * Create a file using the 'touch' command that is named yourusername.txt. Take a screenshot of your terminal and send it to Meg and Matt via email or slack.
 
 [Recording of the class session.](https://drive.google.com/file/d/1RsECOoIZHkLCoqIiQ3Ym0cn6dfqeV70r/view?usp=sharing) - This is hosted via google drive.
+
+
 ---
 
 ### Day 2: Friday, Jan. 14
