@@ -113,7 +113,8 @@ Goals:
 |10:15am - [[Lab: Trimming reads]]|Ryan|
 
 Homework:
-* TBD
+* Quality Assessment: Send the file labeled EPP575_raw_multiqc_report.html to mstaton1@utk.edu and mhuff10@utk.edu. This file must contain quality assessment information of both read pairs for sample SRR17062759.
+* Trimming Reads: TBD
 
 ---
 
