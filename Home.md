@@ -10,7 +10,7 @@ Location: Ag Campus, PBB 160
 For registered students, please review [the syllabus](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP531-2022-RNASeq-syllabus-version2.pdf), which contains important information on **attendance and grading.**
 
 ## Modality - Zoom/Videos
-You may attend via Zoom. The instructor has emailed the link out to everyone, please email if you need it to be resent.
+Everything is now on Zoom. The instructor has emailed the link out to everyone, please email if you need it to be resent.
 
 
 We will host recordings of all classes for anyone who is unable to attend class or wishes to review the material at a later time. The recordings of the classes will be posted below.
@@ -72,7 +72,7 @@ Goals:
 |10:25am -[Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) with [Practice Questions](https://docs.google.com/presentation/d/10qFkfx7X5FbBFqaivduBdNSgbAHJOv0-/edit?usp=sharing&ouid=110261584076592302784&rtpof=true&sd=true)|Trinity (Backup: Meg)|
 
 Homework:
-* TBD
+* Create a file using the 'touch' command that is named yourusername.txt. Take a screenshot of your terminal and send it to Meg and Matt via email or slack.
 
 ---
 
@@ -84,12 +84,12 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)|Lav (Backup:Meg)|
+|9:00am - [Directory Organization and Lab Notebooks](https://docs.google.com/presentation/d/1Bppfe7DyC_fBkuV5oA7v0BDEIHPXrST2VswJ8T7RUoQ/edit?usp=sharing)|Meg|
 |9:20am - Finish [Software Carpentry Lesson 3 - Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create/index.html) with [Practice Questions](https://docs.google.com/presentation/d/10qFkfx7X5FbBFqaivduBdNSgbAHJOv0-/edit?usp=sharing&ouid=110261584076592302784&rtpof=true&sd=true) |Trinity|
 |9:45am - Break||
 |10:00am - ISAAC - the High Performance Cluster for UT |Victor Hazelwood, Director of High Performance & Scientific Computing (HPSC) |
 |10:30am - Lab: [[BLAST]] and Transferring Files - [SCP Slides](https://docs.google.com/presentation/d/1gJOOzGhdVwn3jUeuOF0603mncbMhH1NN/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [[SCP Lab]]|Meg|
-|11:00am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Lav (Backup: Meg)|
+|11:00am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Meg)|
 
 Homework:
 * TBD
