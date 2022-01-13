@@ -49,7 +49,7 @@ This course has been designed and will be taught by a group of students, staff, 
 * Trinity Hamm, PhD student in Entomology and Plant Pathology
 
 ## Code of Conduct
-This workshop is a community event intended for networking and collaboration as well as learning. We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the workshop. To make clear what is expected, everyone taking part —instructors, helpers, organizers, and learners—is required to conform to the [[Code of Conduct]]. Any concerns should be emailed directly to Meg Staton.
+We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to others. Any concerns should be emailed directly to Meg Staton.
 
 ## Course data
 This course will utilize publicly available data associated with _Arabidopsis thaliana_, a well-understood model organism.
