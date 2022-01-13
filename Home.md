@@ -130,7 +130,7 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - Slides: Read Mapping|Lav|
+|9:00am - [Slides: Read Mapping](https://docs.google.com/presentation/d/15hdlq9HQhrWFPXNj6coh3CZMivdwErv1/edit?usp=sharing&ouid=109555527566570618682&rtpof=true&sd=true)|Lav|
 |Discuss GFF3 format||
 |9:30am - [[Lab: Read mapping]] (STAR)||
 |As reads map, Slides discussing SAM/BAM/CRAM formats||
@@ -152,7 +152,7 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - Slides: Counting Reads|Ryan|
+|9:00am - [Slides: Counting Reads](https://docs.google.com/presentation/d/1CA4MJvokRtB1rw7tG3-42XbQsq2niXo4VLb3tsweP-I/edit?usp=sharing)|Ryan|
 |9:30am - [[Lab: Counting Reads]] (HTSeq-count)|Ryan|
 |10 minute break||
 |10:15am - [Slides: Scaling Up with Nextflow Workflows (Optional)](https://docs.google.com/presentation/d/12WJ__Ac-ywsz-qH9tMlVfpO8X2GDBVVqSBkytL4tu1k/edit?usp=sharing)|Matt|
