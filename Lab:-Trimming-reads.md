@@ -141,7 +141,7 @@ cd trimming_example
 If it isn't already loaded from the previous lab section, make fastqc available:
  
 ```
-spack load fastqc@0.11.9%gcc@8.3.1
+spack load fastqc@0.11.9%gcc@8.4.1
 ```
 
 Run the following:
