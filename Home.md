@@ -108,12 +108,13 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00am - [Slides: Introduction to RNA Sequencing](https://docs.google.com/presentation/d/1S4AODKBJ0SsOF6EaO-i9_CfdL1wP16a3qz6XFv-LIQs/edit?usp=sharing)|Matt|
+|9:00am - Lab: [[BLAST]] and Transferring Files - [SCP Slides](https://docs.google.com/presentation/d/1gJOOzGhdVwn3jUeuOF0603mncbMhH1NN/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [[SCP Lab]]|Meg|
+|9:30am - [Slides: Introduction to RNA Sequencing](https://docs.google.com/presentation/d/1S4AODKBJ0SsOF6EaO-i9_CfdL1wP16a3qz6XFv-LIQs/edit?usp=sharing)|Matt|
 |Discuss FASTQ/FASTA formats, paired-end vs single-end|Matt|
-|9:30am - [[Lab: Quality Assessment]] (FastQC/MultiQC)|Matt|
 |10 minute break||
-|10:00am - [Slides: Trimming](https://docs.google.com/presentation/d/1c4WDoSgBcs-GThq7JiBLxQ9DwKzDtVeM_XwrrAt4nNY/edit?usp=sharing)|Ryan|
-|10:15am - [[Lab: Trimming reads]]|Ryan|
+|10:00am - [[Lab: Quality Assessment]] (FastQC/MultiQC)|Matt|
+|10:40am - [Slides: Trimming](https://docs.google.com/presentation/d/1c4WDoSgBcs-GThq7JiBLxQ9DwKzDtVeM_XwrrAt4nNY/edit?usp=sharing)|Ryan|
+|11:00am - [[Lab: Trimming reads]]|Ryan|
 
 Homework:
 * Quality Assessment: Send the file labeled EPP575_raw_multiqc_report.html to mstaton1@utk.edu and mhuff10@utk.edu. This file must contain quality assessment information of both read pairs for sample SRR17062759.
