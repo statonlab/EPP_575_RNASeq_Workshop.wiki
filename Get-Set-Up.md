@@ -1,7 +1,7 @@
 ## Edit your OIT account
 If you haven't already...
 
-Navigate to [https://setuplinux.utk.edu/](https://setuplinux.utk.edu/), login. You may have to logout and log back in to get it to work.
+Navigate to [https://setuplinux.utk.edu/](https://setuplinux.utk.edu/), login. You may have to logout and log back in to get it to work. Make sure to click "Create Account" to ensure this works.
 
 [Activate the VPN](https://help.utk.edu/kb/index.php?func=show&e=2712)
 
