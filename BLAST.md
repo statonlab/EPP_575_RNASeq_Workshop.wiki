@@ -32,42 +32,8 @@ source .bash_profile
 ```
 
 This will happen automatically next time you log in. 
-
-
-{| class="wikitable"
-|+ Caption text
-|-
-! You MAY get this error message: 
-|-
-| ```
-==> Error: `spack load` requires spack's shell support.
- To set up shell support, run the command below for your shell.
- For bash/zsh/sh:
-  . /pickett_shared/spack/share/spack/setup-env.sh
-  
- For csh/tcsh:
-  source /pickett_shared/spack/share/spack/setup-env.csh
-  
- For fish:
-  source /pickett_shared/spack/share/spack/setup-env.fish
-  
- Or, if you do not want to use shell support, run one of these instead:
-  
-   eval `spack load --sh ` /mupb4i5 # bash/zsh/sh
-   eval `spack load --csh ` /mupb4i5 # csh/tcsh
-   eval `spack load --fish` /mupb4i5 # fish
-```
-|-
-| In this case, follow the suggestion for sh and run:
-```
-. /pickett_shared/spack/share/spack/setup-env.sh
-```
-That should fix the problem.
-|}
-
----	
-> You MAY get this error message:
----
+	
+You MAY get this error message:
 ```
 ==> Error: `spack load` requires spack's shell support.
  To set up shell support, run the command below for your shell.
@@ -90,9 +56,7 @@ In this case, follow the suggestion for sh and run:
 ```
 . /pickett_shared/spack/share/spack/setup-env.sh
 ```
----
-> That should fix the problem.
----
+That should fix the problem.
 
 
 Lets see what cool software we can play with! This is everything spack *can* install:
@@ -112,16 +76,16 @@ We know we want blast, so we can ask if it is available directly
 spack find blast
 ~~~
 
-Okay, so it seems like it isn't installed, but that is misleading. We've chosen a difficult package to work with for your first package, but only because it is common and there are many versions. Lets do some digging
+Okay, so it seems like it isn't installed, but that is misleading. We've chosen a difficult package to work with for your first package, but only because it is common and there are many versions. Let's do some digging
 
 
-First, lets search for "spack blast". Yes, internet searches are your best friend when it comes to linux.
+First, lets search for "spack blast". Yes, internet searches are your best friend when it comes to Linux.
 
 Okay now lets look for blastplus:
-``` spack find blastplus```
+``` spack find blast-plus```
 
-Ug still not working but we're getting closer. We've got too many blastplus installs! Lets try picking one specific package:
-``` spack load /mupb4i5```
+Ug still not working but we're getting closer. We've got too many blast-plus installs! Let's try picking one specific package by using its "hash". Hashes must be preceded by a forward slash:
+``` spack load /ssttaxu```
 
 
 Is it working? 
@@ -135,8 +99,12 @@ BLAST
 ====
 BLAST is one of the most common bioinformatics tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick tutorial of web BLAST here](https://www.tigm.org/updated-blast-tutorial/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). However, you can perform many more BLAST computations on an HPC.  
 
-
-
+BLAST has a number of possible programs to run depending on whether you have nucleotide or protein sequences:
+* nucleotide query and nucleotide db - blastn
+* nucleotide query and nucleotide db - tblastx (includes six frame translation of query and db sequences)
+* nucleotide query and protein db - blastx (includes six frame translation of query sequences)
+* protein query and nucleotide db - tblastn (includes six frame translation of db sequences)
+* protein query and protein db - blastp
 
 ## Get Data
 
@@ -158,16 +126,6 @@ This is only part of the human and cow protein files. check out how big they are
 ~~~
          ls -lh
 ~~~
-
-
-
-
-BLAST has a number of possible programs to run depending on whether you have nucleotide or protein sequences:
-* nucleotide query and nucleotide db - blastn
-* nucleotide query and nucleotide db - tblastx (includes six frame translation of query and db sequences)
-* nucleotide query and protein db - blastx (includes six frame translation of query sequences)
-* protein query and nucleotide db - tblastn (includes six frame translation of db sequences)
-* protein query and protein db - blastp
 
 ## Running BLAST - Protein vs Protein on the command line
 Lets go back to our blast directory.  The database files are both gzipped, so lets unzip them
