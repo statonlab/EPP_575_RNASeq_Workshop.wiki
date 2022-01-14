@@ -21,7 +21,7 @@ nano .bash_profile
 
 To the *bottom* of the .bash_profile file, add:
 ```
-export SPACK_ROOT=/pickett/spack
+export SPACK_ROOT=/pickett_shared/spack
 PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
 $SPACK_ROOT/share/spack/setup-env.sh
 ```
