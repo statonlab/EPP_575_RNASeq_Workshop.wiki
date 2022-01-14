@@ -57,3 +57,24 @@ And lets decompress it:
 unzip shell-lesson-data.zip
 ```
 
+## Access Spack system.
+
+Within your home directory, update your `.bash_profile` to add the following:
+
+```
+# .bash_profile
+
+# Get the aliases and functions
+if [ -f ~/.bashrc ]; then
+	. ~/.bashrc
+fi
+
+# User specific environment and startup programs
+
+export SPACK_ROOT=/pickett_shared/spack
+PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
+. $SPACK_ROOT/share/spack/setup-env.sh
+
+exec newgrp statonutia
+```
+
