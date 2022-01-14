@@ -92,7 +92,7 @@ Goals:
 |9:45am - Break||
 |10:00am - [ISAAC - the High Performance Cluster for UT](https://docs.google.com/presentation/d/1UanBCDoDeeOulN5h5HjMFb69f7h2oLvQ/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) |Victor Hazelwood, Director of High Performance & Scientific Computing (HPSC) |
 |10:30am - Lab: [[BLAST]] and Transferring Files - [SCP Slides](https://docs.google.com/presentation/d/1gJOOzGhdVwn3jUeuOF0603mncbMhH1NN/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) and [[SCP Lab]]|Meg|
-|11:00am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Meg)|
+|11:00am - [Software Carpentry Lesson 4 - Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html)|Meg|
 
 Homework:
 * TBD
