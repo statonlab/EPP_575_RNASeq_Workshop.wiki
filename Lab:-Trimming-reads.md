@@ -193,6 +193,6 @@ do
 		$R1 \
 		$R2 \
 		-o $BASE \
-		>& $BASE.trim_output &
+		>& $BASE.trim_output
 done
 ```
