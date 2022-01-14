@@ -1,38 +1,15 @@
-BLAST
-====
-BLAST is one of the most common bioinformatics tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick tutorial of web BLAST here](https://www.tigm.org/updated-blast-tutorial/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). However, you can perform many more BLAST computations on an HPC.  
-
-
+Spack Set Up
+============
 ## Set Up
 
-If you haven't already, log into sphinx.
+If you haven't already, log into sphinx. Stay in your home directory.
+```
+ssh yourusername@sphinx.ag.utk.edu
+```
 
+## Finding software
 
-## Get Data
-
-Make a directory to hold our blast lesson. 
-
-~~~
-	mkdir blast_examples
-	cd blast_examples
-~~~
-
-Let's start by downloading some data. Grab some cow and human RefSeq proteins from NCBI:
-~~~
-	wget ftp://ftp.ncbi.nih.gov/refseq/B_taurus/mRNA_Prot/cow.1.protein.faa.gz
-	wget ftp://ftp.ncbi.nih.gov/refseq/H_sapiens/mRNA_Prot/human.1.protein.faa.gz
-~~~
-	
-This is only part of the human and cow protein files. check out how big they are:
-
-~~~
-         ls -lh
-~~~
-
-
-## Find the software
-
-BLAST is available through [the spack system](https://spack.io/). Spack manages scientific software (usually pretty well but not always!) This is a way for a computer system to manage many software packages and make them available to users. For you to use spack, we need to add some information to a file in your home directory called `.bash_profile`. This is a hidden file that you normally don't have to worry about too much. It contains commands that run every time you log in, and it's usually for configurations.
+Many software packages are available through [the spack system](https://spack.io/). Spack manages scientific software (usually pretty well but not always!) This is a way for a computer system to manage many software packages and make them available to users. For you to use spack, we need to add some information to a file in your home directory called `.bash_profile`. This is a hidden file that you normally don't have to worry about too much. It contains commands that run every time you log in, and it's usually for configurations.
 
 To make spack work, we need to add a bit of code to this file.
 ```
@@ -40,7 +17,9 @@ cd ~
 nano .bash_profile
 ```
 
-To the *bottom* of the file, add:
+(Need a nano review? Here's [a video on how to use nano](https://www.youtube.com/watch?v=LCF8Ep0EASY) and covers the basics.)
+
+To the *bottom* of the .bash_profile file, add:
 ```
 export SPACK_ROOT=/pickett/spack
 PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
@@ -51,7 +30,29 @@ Now save and exit nano. For this session only (you don't ever have to do this ag
 ```
 source .bash_profile
 ```
+
 This will happen automatically next time you log in. 
+
+---	
+> You MAY get this error message:
+==> Error: `spack load` requires spack's shell support.
+ To set up shell support, run the command below for your shell.
+ For bash/zsh/sh:
+  . /pickett_shared/spack/share/spack/setup-env.sh
+  
+ For csh/tcsh:
+  source /pickett_shared/spack/share/spack/setup-env.csh
+  
+ For fish:
+  source /pickett_shared/spack/share/spack/setup-env.fish
+  
+ Or, if you do not want to use shell support, run one of these instead:
+  
+   eval `spack load --sh ` /mupb4i5 # bash/zsh/sh
+   eval `spack load --csh ` /mupb4i5 # csh/tcsh
+   eval `spack load --fish` /mupb4i5 # fish
+---
+
 
 Lets see what cool software we can play with! This is everything spack *can* install:
 
@@ -88,6 +89,37 @@ Is it working?
 blastn -version
 blastp -help
 ~~~
+
+BLAST
+====
+BLAST is one of the most common bioinformatics tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick tutorial of web BLAST here](https://www.tigm.org/updated-blast-tutorial/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). However, you can perform many more BLAST computations on an HPC.  
+
+
+
+
+## Get Data
+
+Make a directory to hold our blast lesson. 
+
+~~~
+	mkdir blast_examples
+	cd blast_examples
+~~~
+
+Let's start by downloading some data. Grab some cow and human RefSeq proteins from NCBI:
+~~~
+	wget ftp://ftp.ncbi.nih.gov/refseq/B_taurus/mRNA_Prot/cow.1.protein.faa.gz
+	wget ftp://ftp.ncbi.nih.gov/refseq/H_sapiens/mRNA_Prot/human.1.protein.faa.gz
+~~~
+	
+This is only part of the human and cow protein files. check out how big they are:
+
+~~~
+         ls -lh
+~~~
+
+
+
 
 BLAST has a number of possible programs to run depending on whether you have nucleotide or protein sequences:
 * nucleotide query and nucleotide db - blastn
