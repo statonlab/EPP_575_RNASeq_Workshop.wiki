@@ -51,8 +51,8 @@ cd trimming_example
 Create symbolic links to the example datasets:
 
 ```
-ln -s /pickett_centaur/project/EPP575_testrun/raw_data/trimming_example/example_* ./
-cp /pickett_centaur/project/EPP575_testrun/raw_data/trimming_example/truseq_adapters.fa ./
+ln -s /pickett_shared/teaching/EPP575_Jan2022/raw_data/trimming_example/example_* ./
+cp /pickett_shared/teaching/EPP575_Jan2022/raw_data/trimming_example/truseq_adapters.fa ./
 ```
 
 
@@ -126,7 +126,7 @@ Skewer is saved locally, so we won't need spack this time.
 To run Skewer on the example files:
 
 ```
-/pickett_centaur/software/skewer/skewer \
+/sphinx_local/software/skewer/skewer \
   -x ../../../raw_data/trimming_example/truseq_adapters.fa \
   -l 30 \
   ../../../raw_data/trimming_example/example_1.fastq \
@@ -161,7 +161,7 @@ For the sake of illustration and computation, we used a small dataset for this l
 
 ```
 cd 2a_trimming
-ln -s /pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/*.fastq ./
+ln -s /pickett_shared/teaching/EPP575_Jan2022/analysis/2a_trimming/*.fastq ./
 ```
 
 If you'd like to follow the exact steps used in preparing these files, see the *Appendix* below.
@@ -173,7 +173,7 @@ If you'd like to follow the exact steps used in preparing these files, see the *
 The following settings were used to trim the Arabidopsis data using Skewer:
 
 ```
-for R1 in /pickett_centaur/project/EPP575_testrun/raw_data/*_1.fastq
+for R1 in /pickett_shared/teaching/EPP575_Jan2022/raw_data/*_1.fastq
 do
 	R2=`sed 's/_1/_2/' <(echo $R1)`
 	BASE=$( basename $R1 | sed 's/_1.fastq//g')
@@ -181,8 +181,8 @@ do
 	echo "R2 $R2"
 	echo "BASE $BASE"
 
-	/pickett_centaur/software/skewer/skewer \
-		-x /pickett_centaur/software/Trimmomatic-0.39/adapters/all.fa \
+	/sphinx_local/software/skewer/skewer \
+		-x /sphinx_local/software/Trimmomatic-0.39/adapters/all.fa \
 		-l 30 \
 		$R1 \
 		$R2 \
