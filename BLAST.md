@@ -205,6 +205,11 @@ Whoa!? What are those slashes? In a practical sense, these tell the shell "I'm n
 
 Check out the results with nano.
 
+You MAY get an error message such as `Segmentation fault` when running nano. If so, load it from spack:
+```
+spack load nano
+```
+
 Tab-delimited has these default columns:
 ~~~
 	qseqid 		Query sequence ID
