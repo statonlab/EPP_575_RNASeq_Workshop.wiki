@@ -117,7 +117,7 @@ Goals:
 
 Homework:
 * Quality Assessment: Send the file labeled EPP575_raw_multiqc_report.html to mstaton1@utk.edu and mhuff10@utk.edu. This file must contain quality assessment information of both read pairs for sample SRR17062759.
-* Trimming Reads: TBD
+* Trimming Reads: Comment on the differences you find in the FastQC html reports on the 'trimming_example' data before and after trimming with Skewer. Send a brief summary (5 sentences or fewer) to mstaton1@utk.edu and mhuff10@utk.edu.
 
 ---
 
