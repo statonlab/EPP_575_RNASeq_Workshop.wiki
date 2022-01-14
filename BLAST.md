@@ -35,6 +35,7 @@ This will happen automatically next time you log in.
 
 ---	
 > You MAY get this error message:
+---
 ```
 ==> Error: `spack load` requires spack's shell support.
  To set up shell support, run the command below for your shell.
@@ -57,7 +58,8 @@ In this case, follow the suggestion for sh and run:
 ```
 . /pickett_shared/spack/share/spack/setup-env.sh
 ```
-That should fix the problem.
+---
+> That should fix the problem.
 ---
 
 
