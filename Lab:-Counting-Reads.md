@@ -37,6 +37,8 @@ htseq-count --help
 Change to your analysis directory and run the following:
 
 ```
+# go to your personal analysis directory
+
 mkdir 4_featureCount
 cd 4_featureCount
 ```
@@ -46,26 +48,14 @@ cd 4_featureCount
 ## 3. Run HTseq 
 
 ```
-for bam in /pickett_centaur/project/EPP575_testrun/analysis/3_readAlignment/*.bam
-do
-	base=$( basename $bam | sed 's/.Aligned.sortedByCoord.out.bam//g')
-
-	echo "bam $bam"
-	echo "base $base"
-
-	htseq-count \
-		--format=bam \
-		--order=pos \
-		--stranded=no \
-		--type=gene \
-		--idattr=ID \
-		$bam \
-		/pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
-		>$base.counts.txt
-		2> $base.out
-
-done
+htseq-count \
+	--format=bam \
+	--order=pos \
+	--stranded=no \
+	--type=gene \
+	--idattr=ID \
+	../3_readAlignment/SRR17062759.Aligned.sortedByCoord.out.bam \
+	/pickett_shared/teaching/EPP575_Jan2022/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
+	> SRR17062759.counts.txt
+	2> SRR17062759.out
 ```
-
-
-## Appendix
