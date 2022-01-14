@@ -33,6 +33,38 @@ source .bash_profile
 
 This will happen automatically next time you log in. 
 
+
+{| class="wikitable"
+|+ Caption text
+|-
+! You MAY get this error message: 
+|-
+| ```
+==> Error: `spack load` requires spack's shell support.
+ To set up shell support, run the command below for your shell.
+ For bash/zsh/sh:
+  . /pickett_shared/spack/share/spack/setup-env.sh
+  
+ For csh/tcsh:
+  source /pickett_shared/spack/share/spack/setup-env.csh
+  
+ For fish:
+  source /pickett_shared/spack/share/spack/setup-env.fish
+  
+ Or, if you do not want to use shell support, run one of these instead:
+  
+   eval `spack load --sh ` /mupb4i5 # bash/zsh/sh
+   eval `spack load --csh ` /mupb4i5 # csh/tcsh
+   eval `spack load --fish` /mupb4i5 # fish
+```
+|-
+| In this case, follow the suggestion for sh and run:
+```
+. /pickett_shared/spack/share/spack/setup-env.sh
+```
+That should fix the problem.
+|}
+
 ---	
 > You MAY get this error message:
 ---
