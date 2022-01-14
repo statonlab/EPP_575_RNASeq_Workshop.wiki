@@ -21,7 +21,7 @@ HTSeq allows for highly customizable count approaches for many data types. Depen
 ## 1. Load HTSeq using spack
 
 ```
-spack load py-htseq@0.11.2%gcc@8.3.1
+spack load py-htseq@0.11.2%gcc@8.4.1
 ```
 
 Make sure htseq-count is functional
