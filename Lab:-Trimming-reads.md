@@ -43,6 +43,8 @@ Go to your personal project directory.
 Change to the raw_data directory in your analysis directory, then create a trimming_example subdirectory:
 
 ```
+# go to your personal analysis directory
+
 cd raw_data
 mkdir trimming_example
 cd trimming_example
@@ -88,6 +90,8 @@ Press 'q' to escape the text viewer. Let's allow actual bioinformatic tools to p
 Go to your analysis directory from the last lab, change to the 1_fastqcRaw subdirectory, then make a subdirectory for this example:
 
 ```
+# go to your personal analysis directory
+
 cd 1_fastqcRaw
 mkdir trimming_example
 cd trimming_example
@@ -116,6 +120,8 @@ Note the use of "../" to give the relative path to our input data.
 Now that we've seen the quality metrics for our data, we'll clean it up using Skewer. Change back to your analysis directory and make a new directory for trimming along with a subdirectory for this example.
 
 ```
+# go to your personal analysis directory
+
 mkdir 2a_trimming
 mkdir 2a_trimming/trimming_example
 cd 2a_trimming/trimming_example
