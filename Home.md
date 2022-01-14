@@ -97,6 +97,8 @@ Goals:
 Homework:
 * TBD
 
+[Recording of the class session.](https://drive.google.com/file/d/1YfNQcw7ZcnUZ257y-K_TrIJNGgWKHGlq/view?usp=sharing)
+
 ---
 
 ### Day 3: Tuesday, Jan. 18
