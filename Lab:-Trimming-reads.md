@@ -16,6 +16,47 @@ https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-7933/samples/
 
 Samples were subsetted to include only the first one million sequences in each file. These samples are for today's lab only, if you're interested in applying trimming to the actual course data, the relevant methodology will be provided at the end of this page in the *Appendix* section.
 
+An overview of how we'll manage the Arabidopsis data alongside the example data in our directories is shown below:
+
+```
+
+raw_data/
+    SRR17062759_1.fastq
+    SRR17062759_2.fastq
+    trimming_example/
+        example_1.fastq
+        example_2.fastq
+        truseq_adapters.fa
+
+analysis/
+    1_fastqcRaw/
+        SRR17062759_1.fastQC/
+            SRR17062759_1.fastQC.out
+            EPP575_raw_multiqc_report.html
+        trimming_example/
+            example_1.fastQC.out
+            example_2.fastQC.out
+
+    2a_trimming/
+        trimming_example/
+            example.trim_output
+            example-trimmed-pair1_fastqc.html
+            example-trimmed-pair2_fastqc.html
+
+    2b_fastqcTrimmed/
+        SRR17062759-trimmed-pair1.fastQC/
+        SRR17062759-trimmed-pair2.fastQC/
+        SRR17062759_trimmed_1.fastQC.out
+        SRR17062759_trimmed_2.fastQC.out
+        trimming_example/
+            example_summary_trimmed/
+            example_trimmed_1.fastQC.out
+            example_trimmed_2.fastQC.out
+
+```
+
+
+
 # Steps:
 
 
@@ -141,24 +182,47 @@ To run Skewer on the example files:
   >& example.trim_output
 ```
 
+To run Skewer on SRR17062759:
+
+```
+cd ..
+
+/sphinx_local/software/skewer/skewer \
+  -x /sphinx_local/software/Trimmomatic-0.39/adapters/all.fa \
+  -l 30 \
+  ../../raw_data/SRR17062759_1.fastq \
+  ../../raw_data/SRR17062759_2.fastq \
+  -o SRR17062759 \
+  >& SRR17062759.trim_output
+```
 
 ## 6. Check QC after trimming
 
 Change back to the analysis directory and create the following directories:
 
 ```
+# go to analysis directory
+
 mkdir 2b_fastqcTrimmed
 mkdir 2b_fastqcTrimmed/trimming_example
 cd 2b_fastqcTrimmed/trimming_example
-```
 
-Now run fastqc again
-
-```
 mkdir example_summary_trimmed
 fastqc -o example_summary_trimmed ../../2a_trimming/trimming_example/example-trimmed-pair1.fastq >& example_trimmed_1.fastQC.out
 fastqc -o example_summary_trimmed ../../2a_trimming/trimming_example/example-trimmed-pair2.fastq >& example_trimmed_2.fastQC.out
 ```
+
+Now run fastqc again on the "real" dataset:
+
+```
+cd ..
+
+mkdir SRR17062759-trimmed-pair1.fastQC
+mkdir SRR17062759-trimmed-pair2.fastQC
+fastqc -o SRR17062759-trimmed-pair1.fastQC ../../2a_trimming/SRR17062759-trimmed-pair1.fastq >& SRR17062759_trimmed_1.fastQC.out
+fastqc -o SRR17062759-trimmed-pair2.fastQC ../../2a_trimming/SRR17062759-trimmed-pair2.fastq >& SRR17062759_trimmed_2.fastQC.out
+```
+
 
 
 ## 7. Prepare raw dataset for tomorrow's lab:
@@ -176,7 +240,7 @@ If you'd like to follow the exact steps used in preparing these files, see the *
 
 ## Appendix
 
-The following settings were used to trim the Arabidopsis data using Skewer:
+The following settings were used to trim the Arabidopsis data using Skewer. For now, we already have these completed files in our analysis directory, but the data can be processed automatically using a for-loop (we'll discuss this on Thursday).
 
 ```
 for R1 in /pickett_shared/teaching/EPP575_Jan2022/raw_data/*_1.fastq
