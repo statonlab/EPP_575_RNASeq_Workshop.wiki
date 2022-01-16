@@ -6,12 +6,12 @@
 
 ## Quality assessment of read files
 
-All raw data will be located in `/pickett_centaur/project/EPP575_testrun/raw_data/`.
+All raw data will be located in `/pickett_shared/teaching/EPP575_Winter2022/raw_data/`.
 
 To confirm, run:
 
 ```
-ls /pickett_centaur/project/EPP575_testrun/raw_data/
+ls /pickett_shared/teaching/EPP575_Winter2022/raw_data/
 ```
 
 You should see 8 files. Does that mean we have 8 samples?
@@ -23,7 +23,7 @@ These files are big, and copying each file will use up too much memory for our s
 Navigate to your personal working directory, and create a directory to store your raw data. Within this directory, run this command:
 
 ```
-ln -s /pickett_centaur/project/EPP575_testrun/raw_data/SRR17062759_1.fastq
+ln -s /pickett_shared/teaching/EPP575_Winter2022/raw_data/SRR17062759_1.fastq
 ```
 
 This creates a symbolic link to the file; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. 
@@ -35,11 +35,13 @@ mkdir 1_fastqcRaw
 cd 1_fastqcRaw
 ```
 
-FastQC is not available by default on Centaur; load it with the following command:
+FastQC is not available by default on Sphinx; load it with the following command:
 
 ``` 
-spack load fastqc@0.11.9%gcc@8.3.1
+spack load fastqc@0.11.9%gcc@8.4.1
 ```
+
+This is an alternative to the way Meg discussed loading Spack packages on Friday; use whichever method you prefer.
 
 Test that fastqc loaded properly for you. What message pops up if you just run `fastqc`? How about `fastqc -h`?
 
@@ -61,7 +63,7 @@ We have performed quality assessment on one read pair file for sample SRR1706275
 Once you have both FastQC html files, we can run MultiQC to aggregate our results. Load it with the following command:
 
 ```
-spack load py-multiqc@1.7%gcc@8.3.1
+spack load py-multiqc@1.7%gcc@8.4.1
 ```
 
 In the same directory you ran FastQC, run the following command:
