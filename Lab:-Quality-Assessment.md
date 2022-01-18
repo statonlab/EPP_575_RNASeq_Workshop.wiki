@@ -20,7 +20,14 @@ You should see 8 files. Does that mean we have 8 samples?
 
 These files are big, and copying each file will use up too much memory for our system. Rather than copying files to your directory, I recommend creating a symbolic link.
 
-Navigate to `/pickett_shared/teaching/EPP575_Jan2022/analysis`, and create a directory with your UTK user name; this is where you will store your output files. Within this new directory, create a sub-directory named `raw_data`. Within this directory, run the command:
+Navigate to `/pickett_shared/teaching/EPP575_Jan2022/analysis`, and create a directory with your UTK user name; this is where you will store your output files. 
+
+```
+mkdir <your_username>
+cd <your_username>
+```
+
+Within this new directory, create a sub-directory named `raw_data`. Within this directory, run the command:
 
 ```
 ln -s /pickett_shared/teaching/EPP575_Jan2022/raw_data/SRR17062759_1.fastq
@@ -49,7 +56,7 @@ To run fastqc on your data, run the following:
 
 ```
 mkdir SRR17062759_1.fastQC
-fastqc -o SRR17062759_1.fastQC SRR17062759_1.fastq >& SRR17062759_1.fastQC.out
+fastqc -o SRR17062759_1.fastQC ../../raw_data/SRR17062759_1.fastq >& SRR17062759_1.fastQC.out
 ```
 
 This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing.
