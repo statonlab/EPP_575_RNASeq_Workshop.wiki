@@ -6,12 +6,12 @@
 
 ## Quality assessment of read files
 
-All raw data will be located in `/pickett_shared/teaching/EPP575_Winter2022/raw_data/`.
+All raw data will be located in `/pickett_shared/teaching/EPP575_Jan2022/raw_data/`.
 
 To confirm, run:
 
 ```
-ls /pickett_shared/teaching/EPP575_Winter2022/raw_data/
+ls /pickett_shared/teaching/EPP575_Jan2022/raw_data/
 ```
 
 You should see 8 files. Does that mean we have 8 samples?
@@ -20,15 +20,15 @@ You should see 8 files. Does that mean we have 8 samples?
 
 These files are big, and copying each file will use up too much memory for our system. Rather than copying files to your directory, I recommend creating a symbolic link.
 
-Navigate to your personal working directory, and create a directory to store your raw data. Within this directory, run this command:
+Navigate to `/pickett_shared/teaching/EPP575_Jan2022/analysis`, and create a directory with your UTK user name; this is where you will store your output files. Within this new directory, create a sub-directory named `raw_data`. Within this directory, run the command:
 
 ```
-ln -s /pickett_shared/teaching/EPP575_Winter2022/raw_data/SRR17062759_1.fastq
+ln -s /pickett_shared/teaching/EPP575_Jan2022/raw_data/SRR17062759_1.fastq
 ```
 
-This creates a symbolic link to the file; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. 
+This creates a symbolic link to the file; rather than creating a hard duplicate, this command creates a different type of file that points to the original file.
 
-Within your analysis directory, create the first directory:
+Navigate back up to your main directory, and create a new sub-directory named `analysis`. Within this directory, create a sub-directory to hold the first step of our analysis:
 
 ```
 mkdir 1_fastqcRaw
@@ -41,7 +41,7 @@ FastQC is not available by default on Sphinx; load it with the following command
 spack load fastqc@0.11.9%gcc@8.4.1
 ```
 
-This is an alternative to the way Meg discussed loading Spack packages on Friday; use whichever method you prefer.
+This is an alternative to the way Meg discussed loading Spack packages on Friday - in this case, it woudl look like `spack load /wrz2q7j`; use whichever method you prefer.
 
 Test that fastqc loaded properly for you. What message pops up if you just run `fastqc`? How about `fastqc -h`?
 
