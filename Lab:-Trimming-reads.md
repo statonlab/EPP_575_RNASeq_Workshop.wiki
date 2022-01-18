@@ -231,7 +231,7 @@ For the sake of illustration and computation, we used a small dataset for this l
 
 ```
 cd 2a_trimming
-ln -s /pickett_shared/teaching/EPP575_Jan2022/analysis/2a_trimming/*.fastq ./
+ln -s /pickett_shared/teaching/EPP575_Jan2022/final_outputs/2a_trimming/*.fastq ./
 ```
 
 If you'd like to follow the exact steps used in preparing these files, see the *Appendix* below.
