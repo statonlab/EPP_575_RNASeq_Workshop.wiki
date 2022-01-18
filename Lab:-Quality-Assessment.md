@@ -61,6 +61,10 @@ fastqc -o SRR17062759_1.fastQC ../../raw_data/SRR17062759_1.fastq >& SRR17062759
 
 This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing.
 
+```
+scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP575_Jan2022/analysis/<your_username>/analysis/1_fastqcRaw/SRR17062759_1.fastQC/SRR17062759_1_fastqc.html .
+```
+
 ## Challenge
 
 We have performed quality assessment on one read pair file for sample SRR17062759. **Repeat this for the second read pair file.**
