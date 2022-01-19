@@ -22,11 +22,11 @@ Aligning reads with STAR is a two-step process:
 STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
---genomeFastaFiles /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_TAIR10.fa \
+--genomeFastaFiles /pickett_shared/teaching/EPP575_Jan2022/analysis/lyadav/reference_genome_RNAseq/Athaliana_447_TAIR10.fa \
 --runThreadN 4 \
---sjdbGTFfile /pickett_centaur/project/EPP575_testrun/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
+--sjdbGTFfile /pickett_shared/teaching/EPP575_Jan2022/analysis/lyadav/reference_genome_RNAseq/Athaliana_447_Araport11.gene_exons.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
---sjdbOverhang -1
+--sjdbOverhang 99
 ```
 --runMode: genomeGenerate mode directs STAR to run genome indices generation job.
 
@@ -48,9 +48,10 @@ STAR \
 ```
 STAR \
  --genomeDir ./Star_index \
- --readFilesIn /pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/SRR17062759-trimmed-pair1.fastq pickett_centaur/project/EPP575_testrun/analysis/2a_trimming/SRR17062759-trimmed-pair2.fastq \
+ --readFilesIn ./2a_trimming/SRR17062759-trimmed-pair1.fastq ./2a_trimming/SRR17062759-trimmed-pair2.fastq \
  --runThreadN 4 \
  --outFileNamePrefix ./SRR17062759 \
+ --limitBAMsortRAM 13842584230 \
  --outSAMtype BAM SortedByCoordinate
 ```
 --genomeDir: /path/to/genome_indices_directory
