@@ -5,7 +5,7 @@ This lab will pick up immediately after [[Lab: Identify Differentially Expressed
 Before we get started, we need to ensure the annotation file `Athaliana_447_Araport11.annotation_info.txt` is copied into your current working directory. Similar to how you downloaded your HTSeq results, we will utilize `scp`:
 
 ```
-scp <your_username>@centaur.ag.utk.edu:/pickett_centaur/teaching/EPP575_Jan2022/reference_genome/Athaliana_447_Araport11.annotation_info.txt .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP575_Jan2022/reference_genome/Athaliana_447_Araport11.annotation_info.txt .
 ```
 Again, make sure the target directory is the same as the directory you performed your DESeq2 analysis in.
 
