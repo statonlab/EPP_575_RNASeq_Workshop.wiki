@@ -146,6 +146,8 @@ Goals:
 Homework:
 * Search for MAX2's position in IGV, take a screenshot of the whole screen, and send this screenshot to mstaton1@utk.edu and mhuff10@utk.edu.
 
+[Recording of the class session.](https://drive.google.com/file/d/1NxShxc_unVVByV68qnw6pQrDh6PRTbP0/view?usp=sharing)
+
 ---
 
 ### Day 5: Thursday, Jan. 20
