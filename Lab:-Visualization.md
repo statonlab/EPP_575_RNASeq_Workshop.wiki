@@ -51,7 +51,7 @@ scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP575_Jan2022/re
 Finally, we will copy one of the BAM files, and its corresponding index files, to this directory:
 
 ```
-scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP575_Jan2022/analysis/<your_username>/analysis/3_readAlignment/SRR17062759.Aligned.sortedByCoord.out.bam* .
+scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP575_Jan2022/analysis/<your_username>/analysis/3_Read_mapping/SRR17062759.Aligned.sortedByCoord.out.bam* .
 ```
 
 # Step 4: Load Data Onto IGV
