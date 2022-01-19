@@ -12,7 +12,7 @@ Aligning reads with STAR is a two-step process:
 * Aligning Reads: This step involves using genome indexes files in combination with RNA-seq sequences (FASTA or FASTQ). STAR will map reads to the genome and generate outputs with alignment file (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal tracks etc.
 
 ## **Running STAR**
-### 1. Make a folder to store index files
+### 1. Make folders to store index files and reference 
 
 `mkdir reference_genome_RNAseq`
 
