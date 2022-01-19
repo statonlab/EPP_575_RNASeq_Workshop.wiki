@@ -20,7 +20,9 @@ Aligning reads with STAR is a two-step process:
 
 `mkdir 2a_trimming`
 
+`cd 2a_trimming`
 
+`ln -s /pickett_shared/teaching/EPP575_Jan2022/final_outputs/2a_trimming/*.fastq ./`
 
 `mkdir Star_index`
 
