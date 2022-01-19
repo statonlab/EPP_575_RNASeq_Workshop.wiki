@@ -26,7 +26,7 @@ cd ..
 mkdir Star_index
 cd Star_index
 ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/* ./
-cd..
+cd ..
 ```
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
