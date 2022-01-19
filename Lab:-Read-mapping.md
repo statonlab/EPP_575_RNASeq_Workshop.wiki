@@ -28,7 +28,7 @@ Aligning reads with STAR is a two-step process:
 
 `cd Star_index`
 
-`ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/*.* ./`
+`ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/* ./`
 
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
