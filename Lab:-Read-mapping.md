@@ -12,13 +12,22 @@ Aligning reads with STAR is a two-step process:
 * Aligning Reads: This step involves using genome indexes files in combination with RNA-seq sequences (FASTA or FASTQ). STAR will map reads to the genome and generate outputs with alignment file (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal tracks etc.
 
 ## **Running STAR**
-### 1. Make folders to store index files and reference 
+### 1. Make folder to store index files 
 
-`mkdir reference_genome_RNAseq`
+`mkdir 3_Read_mapping`
+
+`cd 3_Read_mapping`
+
+`mkdir 2a_trimming`
+
+
+
+`mkdir Star_index`
+
+`cd Star_index`
 
 `ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/*.* ./`
 
-`mkdir Star_index`
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
 
@@ -26,9 +35,9 @@ Aligning reads with STAR is a two-step process:
 STAR \
 --runMode genomeGenerate \
 --genomeDir ./Star_index \
---genomeFastaFiles /pickett_shared/teaching/EPP575_Jan2022/analysis/lyadav/reference_genome_RNAseq/Athaliana_447_TAIR10.fa \
---runThreadN 4 \
---sjdbGTFfile /pickett_shared/teaching/EPP575_Jan2022/analysis/lyadav/reference_genome_RNAseq/Athaliana_447_Araport11.gene_exons.gff3 \
+--genomeFastaFiles ./reference_genome_RNAseq/Athaliana_447_TAIR10.fa \
+--runThreadN 1 \
+--sjdbGTFfile ./reference_genome_RNAseq/Athaliana_447_Araport11.gene_exons.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
 ```
