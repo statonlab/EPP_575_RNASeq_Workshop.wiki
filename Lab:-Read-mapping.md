@@ -30,7 +30,7 @@ STAR \
 --runThreadN 4 \
 --sjdbGTFfile /pickett_shared/teaching/EPP575_Jan2022/analysis/lyadav/reference_genome_RNAseq/Athaliana_447_Araport11.gene_exons.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
---sjdbOverhang 99
+--sjdbOverhang 149
 ```
 --runMode: genomeGenerate mode directs STAR to run genome indices generation job.
 
