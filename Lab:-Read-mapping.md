@@ -14,22 +14,20 @@ Aligning reads with STAR is a two-step process:
 ## **Running STAR**
 ### 1. Make folder to store index files 
 
-`mkdir 3_Read_mapping`
+```
+mkdir 3_Read_mapping
+cd 3_Read_mapping
 
-`cd 3_Read_mapping`
+mkdir 2a_trimming
+cd 2a_trimming
+ln -s /pickett_shared/teaching/EPP575_Jan2022/final_outputs/2a_trimming/*.fastq ./
+cd ..
 
-`mkdir 2a_trimming`
-
-`cd 2a_trimming`
-
-`ln -s /pickett_shared/teaching/EPP575_Jan2022/final_outputs/2a_trimming/*.fastq ./`
-
-`mkdir Star_index`
-
-`cd Star_index`
-
-`ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/* ./`
-
+mkdir Star_index
+cd Star_index
+ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/* ./
+cd..
+```
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
 
