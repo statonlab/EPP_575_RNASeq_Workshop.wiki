@@ -144,7 +144,7 @@ Goals:
 |11:00 - [[Lab: Visualization]] (IGV)||
 
 Homework:
-* TBD
+* Search for MAX2's position in IGV, take a screenshot of the whole screen, and send this screenshot to mstaton1@utk.edu and mhuff10@utk.edu.
 
 ---
 
@@ -165,7 +165,7 @@ Goals:
 |11:00am - UTIACR Calendar and RClone|Matt|
 
 Homework:
-* TBD
+* Send the first 20 lines of the Counts file to mstaton1@utk.edu and mhuff10@utk.edu.
 
 ---
 
