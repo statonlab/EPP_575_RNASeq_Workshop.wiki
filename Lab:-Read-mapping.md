@@ -14,6 +14,9 @@ Aligning reads with STAR is a two-step process:
 ## **Running STAR**
 ### 1. Make a folder to store index files
 
+`mkdir reference_genome_RNAseq`
+`ln -s /pickett_shared/teaching/EPP575_Jan2022/reference_genome/*.* ./`
+
 `mkdir Star_index`
 
 ### 2. Generation of Index Files: Input files (Reference Genome, FASTA) and (Annotation, GFF)
