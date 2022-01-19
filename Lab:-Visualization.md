@@ -9,7 +9,7 @@ A BAM Index file, or BAI for short, is an external table of contents for its res
 To index our bam files, run the following command:
 
 ```
-spack load samtools@1.10%gcc@3.4.1
+spack load /iutw2qe
 samtools index SRR17062759.Aligned.sortedByCoord.out.bam
 ```
 
