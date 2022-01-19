@@ -53,7 +53,7 @@ STAR \
 STAR \
  --genomeDir ./Star_index \
  --readFilesIn ./2a_trimming/SRR17062759-trimmed-pair1.fastq ./2a_trimming/SRR17062759-trimmed-pair2.fastq \
- --runThreadN 4 \
+ --runThreadN 1 \
  --outFileNamePrefix ./SRR17062759 \
  --limitBAMsortRAM 13842584230 \
  --outSAMtype BAM SortedByCoordinate
