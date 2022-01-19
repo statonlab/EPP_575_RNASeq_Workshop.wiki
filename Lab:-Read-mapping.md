@@ -65,7 +65,7 @@ STAR \
  --genomeDir ./Star_index \
  --readFilesIn ./2a_trimming/SRR17062759-trimmed-pair1.fastq ./2a_trimming/SRR17062759-trimmed-pair2.fastq \
  --runThreadN 1 \
- --outFileNamePrefix ./SRR17062759 \
+ --outFileNamePrefix ./SRR17062759. \
  --limitBAMsortRAM 13842584230 \
  --outSAMtype BAM SortedByCoordinate
 ```
@@ -75,7 +75,7 @@ STAR \
 
 ### _*****Pair-end data will have two input sequence files and Single-end data will have one input file. (Both pari-end data file needs to be analyzed together).**_
 
---outFileNamePrefix: prefix for all output files
+--outFileNamePrefix: prefix for all output files. You will need to add a period at the end to separate your sample name from STAR's output file extensions.
 
 --outSAMtype: output filetype (SAM default)
 
