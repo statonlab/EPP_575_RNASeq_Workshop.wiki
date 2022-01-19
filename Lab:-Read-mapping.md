@@ -15,6 +15,11 @@ Aligning reads with STAR is a two-step process:
 ### 1. Make folder to store index files 
 
 ```
+spack load star
+spack load /yk7bd6o
+```
+
+```
 mkdir 3_Read_mapping
 cd 3_Read_mapping
 
