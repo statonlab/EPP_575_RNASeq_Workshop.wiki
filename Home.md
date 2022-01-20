@@ -161,10 +161,10 @@ Goals:
 |:-|:-|
 |9:00am - [Slides: Counting Reads](https://docs.google.com/presentation/d/1CA4MJvokRtB1rw7tG3-42XbQsq2niXo4VLb3tsweP-I/edit?usp=sharing)|Ryan|
 |9:15am - [[Lab: Counting Reads]] (HTSeq-count)|Ryan|
-|9:30am - [Slides: Transcriptome Project Design](https://docs.google.com/presentation/d/1RQQjiyLZhAk2T-5CsuwQiyUNSAxAQKewjBF8J0eWF6U/edit?usp=sharing)|Matt|
+|9:30am - [Slides: Transcriptome Project Design](https://docs.google.com/presentation/d/1RQQjiyLZhAk2T-5CsuwQiyUNSAxAQKewjBF8J0eWF6U/edit?usp=sharing) (Slides 1-17)|Matt|
 |10 minute break||
 |10:15am - [Slides: Scaling Up Processes (Optional)](https://docs.google.com/presentation/d/12WJ__Ac-ywsz-qH9tMlVfpO8X2GDBVVqSBkytL4tu1k/edit?usp=sharing)|Matt|
-|11:00am - UTIACR Calendar and RClone|Matt|
+|11:00am - [UTIACR Calendar and RClone](https://docs.google.com/presentation/d/1RQQjiyLZhAk2T-5CsuwQiyUNSAxAQKewjBF8J0eWF6U/edit?usp=sharing) (Slides 18-26)|Matt|
 
 Homework:
 * Send the first 20 lines of the Counts file to mstaton1@utk.edu and mhuff10@utk.edu.
