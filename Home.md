@@ -163,7 +163,7 @@ Goals:
 |9:15am - [[Lab: Counting Reads]] (HTSeq-count)|Ryan|
 |9:30am - [Slides: Transcriptome Project Design](https://docs.google.com/presentation/d/1RQQjiyLZhAk2T-5CsuwQiyUNSAxAQKewjBF8J0eWF6U/edit?usp=sharing)|Matt|
 |10 minute break||
-|10:15am - [Slides: Scaling Up with Nextflow Workflows (Optional)](https://docs.google.com/presentation/d/12WJ__Ac-ywsz-qH9tMlVfpO8X2GDBVVqSBkytL4tu1k/edit?usp=sharing)|Matt|
+|10:15am - [Slides: Scaling Up Processes (Optional)](https://docs.google.com/presentation/d/12WJ__Ac-ywsz-qH9tMlVfpO8X2GDBVVqSBkytL4tu1k/edit?usp=sharing)|Matt|
 |11:00am - UTIACR Calendar and RClone|Matt|
 
 Homework:
