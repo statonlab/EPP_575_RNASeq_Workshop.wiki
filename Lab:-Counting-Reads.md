@@ -56,6 +56,6 @@ htseq-count \
 	--idattr=ID \
 	../3_Read_mapping/SRR17062759.Aligned.sortedByCoord.out.bam \
 	/pickett_shared/teaching/EPP575_Jan2022/reference_genome/Athaliana_447_Araport11.gene_exons.gff3 \
-	> SRR17062759.counts.txt
+	> SRR17062759.counts.txt \
 	2> SRR17062759.out
 ```
