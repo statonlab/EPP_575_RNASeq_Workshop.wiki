@@ -171,6 +171,8 @@ Homework:
 
 Additional training on For Loops: [Software Carpentry](https://swcarpentry.github.io/shell-novice/05-loop/index.html).
 
+[Recording of the class session.](https://drive.google.com/file/d/13vmtM9W7TRKf0So-jh32SFxiV9wD_tIe/view?usp=sharing)
+
 ---
 
 ### Day 6: Friday, Jan. 21
