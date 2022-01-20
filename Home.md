@@ -169,6 +169,8 @@ Goals:
 Homework:
 * Send the first 20 lines of the Counts file to mstaton1@utk.edu and mhuff10@utk.edu.
 
+Additional training on For Loops: [Software Carpentry](https://swcarpentry.github.io/shell-novice/05-loop/index.html).
+
 ---
 
 ### Day 6: Friday, Jan. 21
