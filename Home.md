@@ -195,6 +195,8 @@ Homework:
 * DESeq2: Provide a list of the 12 most differentially expressed genes.
 * AgriGO: How many significant GO terms are reported in the agriGO analysis? Send your response to mstaton1@utk.edu and mhuff10@utk.edu.
 
+[Recording of the class session.](https://drive.google.com/file/d/1Y_HUmKlBkPHnEB5Q5xJ4ChZJavvznG9g/view?usp=sharing)
+
 ---
 
 ## Previous course materials
