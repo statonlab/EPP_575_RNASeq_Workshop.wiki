@@ -15,7 +15,7 @@ Again, make sure the target directory is the same as the directory you performed
 install.packages("tibble")
 install.packages("stringr")
 library(tibble)
-library(stringr)
+library(dplyr)
 ```
 
 ## Read in and prepare annotation data
