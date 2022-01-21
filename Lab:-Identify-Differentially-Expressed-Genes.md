@@ -104,7 +104,7 @@ We can now look at how the data clusters in a Principal Component cluster. What 
 
 ```
 rld <- rlog(DESeqData_Max, blind = FALSE)
-plotPCA(rld, intgroup = c("rep"))
+plotPCA(rld, intgroup = c("mut"))
 ```
 
 Now we can look at specific, differentially expressed genes. First, we will need to get the results of DESeq2.
@@ -151,3 +151,7 @@ Rerun this code, but this time look at how the replicate number affects gene exp
 ### Assignment
 
 Print the 12 genes with the most significant differential expression driven by the mutant gene, and send these genes to mstaton1@utk.edu and mhuff10@utk.edu.
+
+### Example code
+
+An example R script can be found [here](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/EPP575_run.R).
