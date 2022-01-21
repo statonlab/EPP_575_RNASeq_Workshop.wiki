@@ -1,5 +1,7 @@
 ### GO Enrichment: agriGO analysis
 
+##R script used in lab [Day_6_GO_enrichment_2022_final.R](https://github.com/statonlab/EPP_575_RNASeq_Workshop/blob/main/Day_6_GO_enrichment_2022_final.R)
+
 This lab will pick up immediately after [[Lab: Identify Differentially Expressed Genes]], within the same Rstudio session and with all your variables and results from DESeq2 still loaded in your environment. The lab will end on [agriGO](http://bioinfo.cau.edu.cn/agriGO/analysis.php) which is where we will perform the GO analysis. 
 
 Before we get started, we need to ensure the annotation file `Athaliana_447_Araport11.annotation_info.txt` is copied into your current working directory. Similar to how you downloaded your HTSeq results, we will utilize `scp`:
